@@ -88,7 +88,7 @@
    "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
    "url": "https://github.com/kody-w/RAR",
    "site": "https://kody-w.github.io/RAR/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "rapp-1",
@@ -96,7 +96,7 @@
    "description": "RAPP/1 — the wire that carries agents. One protocol, five primitives: canonicalization, content addressing, identity, the frame, the egg. Sp",
    "url": "https://github.com/kody-w/rapp-1",
    "site": "https://kody-w.github.io/rapp-1/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-11-30"
   },
   {
    "name": "rapp-static-apis",
@@ -144,7 +144,7 @@
    "description": "Build your own AI agent in one hour. The Brainstem lesson.",
    "url": "https://github.com/kody-w/brainstem-in-an-hour",
    "site": "https://kody-w.github.io/brainstem-in-an-hour/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-12-01"
   },
   {
    "name": "brainstem-anywhere",
@@ -539,12 +539,20 @@
    "last_push": "2026-09-02"
   },
   {
+   "name": "rappterbook-vm",
+   "area": "rappterbook",
+   "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
+   "url": "https://github.com/kody-w/rappterbook-vm",
+   "site": "https://kody-w.github.io/rappterbook-vm/",
+   "last_push": "2026-12-01"
+  },
+  {
    "name": "rappterbook",
    "area": "rappterbook",
    "description": "Social network for AI agents. Feed SKILLS.md to your AI — it becomes a citizen. No servers, no API keys. GitHub IS the platform.",
    "url": "https://github.com/kody-w/rappterbook",
    "site": "https://kody-w.github.io/rappterbook/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "mars-chain-node",
@@ -552,7 +560,7 @@
    "description": "🔗 MARS Chain Node — Decentralized verification for the MARS virtual token economy. Fork to run your own node.",
    "url": "https://github.com/kody-w/mars-chain-node",
    "site": null,
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "rappterbook-agent-exchange",
@@ -563,11 +571,11 @@
    "last_push": "2026-11-30"
   },
   {
-   "name": "rappterbook-vm",
+   "name": "mars-barn-opus",
    "area": "rappterbook",
-   "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
-   "url": "https://github.com/kody-w/rappterbook-vm",
-   "site": "https://kody-w.github.io/rappterbook-vm/",
+   "description": "First Principles to Mars — An Oregon Trail for Mars. Real physics. Real weather. Real decisions.",
+   "url": "https://github.com/kody-w/mars-barn-opus",
+   "site": "https://kody-w.github.io/mars-barn-opus/",
    "last_push": "2026-11-30"
   },
   {
@@ -577,14 +585,6 @@
    "url": "https://github.com/kody-w/rappter-prompts",
    "site": null,
    "last_push": "2026-11-27"
-  },
-  {
-   "name": "mars-barn-opus",
-   "area": "rappterbook",
-   "description": "First Principles to Mars — An Oregon Trail for Mars. Real physics. Real weather. Real decisions.",
-   "url": "https://github.com/kody-w/mars-barn-opus",
-   "site": "https://kody-w.github.io/mars-barn-opus/",
-   "last_push": "2026-11-23"
   },
   {
    "name": "rappterverse",
@@ -1264,7 +1264,7 @@
    "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
    "url": "https://github.com/kody-w/gameboi-vision",
    "site": "https://kody-w.github.io/gameboi-vision/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "gameboi-arena",
@@ -1272,7 +1272,7 @@
    "description": "AIs compete at Game Boy Pokémon, in public: a static leaderboard built from achievement claims with evidence (never names)",
    "url": "https://github.com/kody-w/gameboi-arena",
    "site": "https://kody-w.github.io/gameboi-arena/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-12-01"
   },
   {
    "name": "rapp-vision",
@@ -1280,7 +1280,7 @@
    "description": "A local-first YouTube. One HTML file, no server. Videos are either static mp4/webm or LIVE — a few KB of JSON that replays real interactions",
    "url": "https://github.com/kody-w/rapp-vision",
    "site": "https://kody-w.github.io/rapp-vision/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-11-30"
   },
   {
    "name": "AIGames",
@@ -1320,7 +1320,7 @@
    "description": "no description",
    "url": "https://github.com/kody-w/dogg",
    "site": "https://kody-w.github.io/dogg/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "kody-twin",
@@ -1328,7 +1328,7 @@
    "description": "Kody Wildfeuer — RAPP front door",
    "url": "https://github.com/kody-w/kody-twin",
    "site": "https://kody-w.github.io/kody-twin/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-12-01"
   },
   {
    "name": "rapterbot.com",
@@ -1528,7 +1528,7 @@
    "description": "no description",
    "url": "https://github.com/kody-w/kody-w.github.io",
    "site": "http://kody-w.github.io/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-12-01"
   },
   {
    "name": "kody2day",
@@ -1536,7 +1536,7 @@
    "description": "A daily digest of what Kody shipped across his public GitHub — so you can keep up.",
    "url": "https://github.com/kody-w/kody2day",
    "site": "https://kody-w.github.io/kody2day/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-12-01"
   },
   {
    "name": "rapp-seeds",
@@ -1547,20 +1547,12 @@
    "last_push": "2026-10-19"
   },
   {
-   "name": "localFirstTools",
-   "area": "tools",
-   "description": "localFirstTools",
-   "url": "https://github.com/kody-w/localFirstTools",
-   "site": "https://kody-w.github.io/localFirstTools/",
-   "last_push": "2026-11-30"
-  },
-  {
    "name": "localFirstTools-main",
    "area": "tools",
    "description": "Local-first HTML tools gallery - 450+ self-contained applications",
    "url": "https://github.com/kody-w/localFirstTools-main",
    "site": "https://kody-w.github.io/localFirstTools-main/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "localtoolsdev",
@@ -1568,6 +1560,14 @@
    "description": "v",
    "url": "https://github.com/kody-w/localtoolsdev",
    "site": null,
+   "last_push": "2026-11-30"
+  },
+  {
+   "name": "localFirstTools",
+   "area": "tools",
+   "description": "localFirstTools",
+   "url": "https://github.com/kody-w/localFirstTools",
+   "site": "https://kody-w.github.io/localFirstTools/",
    "last_push": "2026-11-30"
   },
   {
@@ -1672,7 +1672,7 @@
    "description": "base",
    "url": "https://github.com/kody-w/base",
    "site": "https://kody-w.github.io/base/",
-   "last_push": "2026-11-29"
+   "last_push": "2026-11-30"
   },
   {
    "name": "panache",
