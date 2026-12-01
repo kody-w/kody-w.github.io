@@ -7,9 +7,9 @@
   "generator": "scripts/build_frame_06_evidence_tribunal.js",
   "twinRelease": {
     "schema": "kodyw-twin-release-binding/1.0",
-    "releaseSha256": "20cc587e8590a196e46f70bc2ca16d8dc7393c5d1714e3b579bd4d28b187b113",
-    "sourceManifestSha256": "7c42d0d08a3bfe65ffce2043e3650080c4254b48245c8e09e085a12768e66fda",
-    "corpusSha256": "d2805e9b24346b44c752e778e62201639a40c4241f3f05d768c48687a1bb5ab2"
+    "releaseSha256": "7da713432edf607c5002fb89c093e81cdddc37e67a40f4c51191642e40caaf78",
+    "sourceManifestSha256": "2a810a93dfbb617cf54e65dce509112bdbe157434d5a6066112f0e4bba4c479e",
+    "corpusSha256": "7fd77b18907f1e6ce779bd3b7736e96d1db69166526679274c6cb833c2dd5b93"
   },
   "result": {
     "schema": "kodyw-public-evidence-tribunal/1.0",
@@ -20,12 +20,12 @@
     "corpus": {
       "schema": "kodyw-public-twin/1.0",
       "normalizationVersion": "plain-text/1",
-      "corpusSha256": "d2805e9b24346b44c752e778e62201639a40c4241f3f05d768c48687a1bb5ab2",
-      "records": 936,
+      "corpusSha256": "7fd77b18907f1e6ce779bd3b7736e96d1db69166526679274c6cb833c2dd5b93",
+      "records": 937,
       "relations": 1,
       "post": 314,
       "field_note": 116,
-      "work": 506
+      "work": 507
     },
     "chambers": {
       "answer": {
@@ -477,5 +477,5 @@
       }
     ]
   },
-  "receiptSha256": "6712b1e8712d6c417e32b802fd1a2717cd6f9d298e0797f8a56bbb91080d72be"
+  "receiptSha256": "cde6258669ddaaf880e613211008182fbb2ecac27e61a066f3082010ef29e982"
 }
