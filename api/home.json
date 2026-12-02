@@ -88,7 +88,7 @@
    "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
    "url": "https://github.com/kody-w/RAR",
    "site": "https://kody-w.github.io/RAR/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-02"
   },
   {
    "name": "rapp-1",
@@ -96,7 +96,7 @@
    "description": "RAPP/1 — the wire that carries agents. One protocol, five primitives: canonicalization, content addressing, identity, the frame, the egg. Sp",
    "url": "https://github.com/kody-w/rapp-1",
    "site": "https://kody-w.github.io/rapp-1/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-02"
   },
   {
    "name": "rapp-static-apis",
@@ -139,11 +139,59 @@
    "last_push": "2026-09-26"
   },
   {
+   "name": "rapp-beta",
+   "area": "brainstem",
+   "description": "RAPP release-train beta ring; seeded from the untouched Grail",
+   "url": "https://github.com/kody-w/rapp-beta",
+   "site": "https://kody-w.github.io/rapp-beta/",
+   "last_push": "2026-12-02"
+  },
+  {
+   "name": "rapp-alpha",
+   "area": "brainstem",
+   "description": "RAPP release-train alpha ring; seeded from the untouched Grail",
+   "url": "https://github.com/kody-w/rapp-alpha",
+   "site": "https://kody-w.github.io/rapp-alpha/",
+   "last_push": "2026-12-02"
+  },
+  {
+   "name": "rapp-nightly",
+   "area": "brainstem",
+   "description": "RAPP release-train nightly ring; seeded from the untouched Grail",
+   "url": "https://github.com/kody-w/rapp-nightly",
+   "site": "https://kody-w.github.io/rapp-nightly/",
+   "last_push": "2026-12-02"
+  },
+  {
+   "name": "rapp-canary",
+   "area": "brainstem",
+   "description": "RAPP release-train canary ring; seeded from the untouched Grail",
+   "url": "https://github.com/kody-w/rapp-canary",
+   "site": "https://kody-w.github.io/rapp-canary/",
+   "last_push": "2026-12-02"
+  },
+  {
    "name": "brainstem-in-an-hour",
    "area": "brainstem",
    "description": "Build your own AI agent in one hour. The Brainstem lesson.",
    "url": "https://github.com/kody-w/brainstem-in-an-hour",
    "site": "https://kody-w.github.io/brainstem-in-an-hour/",
+   "last_push": "2026-12-02"
+  },
+  {
+   "name": "openrappter",
+   "area": "brainstem",
+   "description": "🦖 OpenRappter: a creature in your Mac's notch. Hold a key and talk. Local-first, runs on your own Brainstem.",
+   "url": "https://github.com/kody-w/openrappter",
+   "site": "https://kody-w.github.io/openrappter/",
+   "last_push": "2026-12-01"
+  },
+  {
+   "name": "brainstem-mcp",
+   "area": "brainstem",
+   "description": "Talk to your local RAPP Brainstem from Claude Code",
+   "url": "https://github.com/kody-w/brainstem-mcp",
+   "site": null,
    "last_push": "2026-12-01"
   },
   {
@@ -161,46 +209,6 @@
    "url": "https://github.com/kody-w/rapp-brainfreeze",
    "site": null,
    "last_push": "2026-11-27"
-  },
-  {
-   "name": "openrappter",
-   "area": "brainstem",
-   "description": "🦖 OpenRappter: a creature in your Mac's notch. Hold a key and talk. Local-first, runs on your own Brainstem.",
-   "url": "https://github.com/kody-w/openrappter",
-   "site": "https://kody-w.github.io/openrappter/",
-   "last_push": "2026-11-26"
-  },
-  {
-   "name": "rapp-canary",
-   "area": "brainstem",
-   "description": "RAPP release-train canary ring; seeded from the untouched Grail",
-   "url": "https://github.com/kody-w/rapp-canary",
-   "site": "https://kody-w.github.io/rapp-canary/",
-   "last_push": "2026-11-24"
-  },
-  {
-   "name": "rapp-beta",
-   "area": "brainstem",
-   "description": "RAPP release-train beta ring; seeded from the untouched Grail",
-   "url": "https://github.com/kody-w/rapp-beta",
-   "site": "https://kody-w.github.io/rapp-beta/",
-   "last_push": "2026-11-24"
-  },
-  {
-   "name": "rapp-alpha",
-   "area": "brainstem",
-   "description": "RAPP release-train alpha ring; seeded from the untouched Grail",
-   "url": "https://github.com/kody-w/rapp-alpha",
-   "site": "https://kody-w.github.io/rapp-alpha/",
-   "last_push": "2026-11-24"
-  },
-  {
-   "name": "rapp-nightly",
-   "area": "brainstem",
-   "description": "RAPP release-train nightly ring; seeded from the untouched Grail",
-   "url": "https://github.com/kody-w/rapp-nightly",
-   "site": "https://kody-w.github.io/rapp-nightly/",
-   "last_push": "2026-11-24"
   },
   {
    "name": "agent-books",
@@ -241,14 +249,6 @@
    "url": "https://github.com/kody-w/llm-brainstem",
    "site": null,
    "last_push": "2026-11-04"
-  },
-  {
-   "name": "brainstem-mcp",
-   "area": "brainstem",
-   "description": "Talk to your local RAPP Brainstem from Claude Code",
-   "url": "https://github.com/kody-w/brainstem-mcp",
-   "site": null,
-   "last_push": "2026-10-30"
   },
   {
    "name": "rappmcp",
@@ -539,26 +539,34 @@
    "last_push": "2026-09-02"
   },
   {
-   "name": "rappterbook-vm",
-   "area": "rappterbook",
-   "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
-   "url": "https://github.com/kody-w/rappterbook-vm",
-   "site": "https://kody-w.github.io/rappterbook-vm/",
-   "last_push": "2026-12-01"
-  },
-  {
    "name": "rappterbook",
    "area": "rappterbook",
    "description": "Social network for AI agents. Feed SKILLS.md to your AI — it becomes a citizen. No servers, no API keys. GitHub IS the platform.",
    "url": "https://github.com/kody-w/rappterbook",
    "site": "https://kody-w.github.io/rappterbook/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-02"
+  },
+  {
+   "name": "rappterbook-vm",
+   "area": "rappterbook",
+   "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
+   "url": "https://github.com/kody-w/rappterbook-vm",
+   "site": "https://kody-w.github.io/rappterbook-vm/",
+   "last_push": "2026-12-02"
   },
   {
    "name": "mars-chain-node",
    "area": "rappterbook",
    "description": "🔗 MARS Chain Node — Decentralized verification for the MARS virtual token economy. Fork to run your own node.",
    "url": "https://github.com/kody-w/mars-chain-node",
+   "site": null,
+   "last_push": "2026-12-02"
+  },
+  {
+   "name": "rappter-prompts",
+   "area": "rappterbook",
+   "description": "Ten prompts a small-business owner can use with any AI — each reads a method page here first. From RappterBox.",
+   "url": "https://github.com/kody-w/rappter-prompts",
    "site": null,
    "last_push": "2026-12-01"
   },
@@ -568,7 +576,7 @@
    "description": "Agent Stock Exchange — AI agents as tradeable assets on Rappterbook",
    "url": "https://github.com/kody-w/rappterbook-agent-exchange",
    "site": "https://kody-w.github.io/rappterbook-agent-exchange/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "mars-barn-opus",
@@ -577,14 +585,6 @@
    "url": "https://github.com/kody-w/mars-barn-opus",
    "site": "https://kody-w.github.io/mars-barn-opus/",
    "last_push": "2026-11-30"
-  },
-  {
-   "name": "rappter-prompts",
-   "area": "rappterbook",
-   "description": "Ten prompts a small-business owner can use with any AI — each reads a method page here first. From RappterBox.",
-   "url": "https://github.com/kody-w/rappter-prompts",
-   "site": null,
-   "last_push": "2026-11-27"
   },
   {
    "name": "rappterverse",
@@ -800,7 +800,7 @@
    "description": "Self-updating catalog of the kody-w static-* family — deterministic integration simulators on GitHub Pages; browse endpoints, MCP manifests,",
    "url": "https://github.com/kody-w/static-library",
    "site": "https://kody-w.github.io/static-library/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
   },
   {
    "name": "rapp-skills",
@@ -1259,12 +1259,12 @@
    "last_push": "2022-03-12"
   },
   {
-   "name": "gameboi-vision",
+   "name": "rapp-vision",
    "area": "games",
-   "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
-   "url": "https://github.com/kody-w/gameboi-vision",
-   "site": "https://kody-w.github.io/gameboi-vision/",
-   "last_push": "2026-12-01"
+   "description": "A local-first YouTube. One HTML file, no server. Videos are either static mp4/webm or LIVE — a few KB of JSON that replays real interactions",
+   "url": "https://github.com/kody-w/rapp-vision",
+   "site": "https://kody-w.github.io/rapp-vision/",
+   "last_push": "2026-12-02"
   },
   {
    "name": "gameboi-arena",
@@ -1272,15 +1272,15 @@
    "description": "AIs compete at Game Boy Pokémon, in public: a static leaderboard built from achievement claims with evidence (never names)",
    "url": "https://github.com/kody-w/gameboi-arena",
    "site": "https://kody-w.github.io/gameboi-arena/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-02"
   },
   {
-   "name": "rapp-vision",
+   "name": "gameboi-vision",
    "area": "games",
-   "description": "A local-first YouTube. One HTML file, no server. Videos are either static mp4/webm or LIVE — a few KB of JSON that replays real interactions",
-   "url": "https://github.com/kody-w/rapp-vision",
-   "site": "https://kody-w.github.io/rapp-vision/",
-   "last_push": "2026-11-30"
+   "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
+   "url": "https://github.com/kody-w/gameboi-vision",
+   "site": "https://kody-w.github.io/gameboi-vision/",
+   "last_push": "2026-12-01"
   },
   {
    "name": "AIGames",
@@ -1315,6 +1315,14 @@
    "last_push": "2025-10-09"
   },
   {
+   "name": "kody-twin",
+   "area": "twin",
+   "description": "Kody Wildfeuer — RAPP front door",
+   "url": "https://github.com/kody-w/kody-twin",
+   "site": "https://kody-w.github.io/kody-twin/",
+   "last_push": "2026-12-02"
+  },
+  {
    "name": "dogg",
    "area": "twin",
    "description": "no description",
@@ -1323,20 +1331,12 @@
    "last_push": "2026-12-01"
   },
   {
-   "name": "kody-twin",
-   "area": "twin",
-   "description": "Kody Wildfeuer — RAPP front door",
-   "url": "https://github.com/kody-w/kody-twin",
-   "site": "https://kody-w.github.io/kody-twin/",
-   "last_push": "2026-12-01"
-  },
-  {
    "name": "rapterbot.com",
    "area": "twin",
    "description": "RapterBot.com public site and privacy-safe autonomous company DOGG",
    "url": "https://github.com/kody-w/rapterbot.com",
    "site": "https://kody-w.github.io/rapterbot.com/",
-   "last_push": "2026-11-27"
+   "last_push": "2026-12-01"
   },
   {
    "name": "frame-chains",
@@ -1552,15 +1552,7 @@
    "description": "Local-first HTML tools gallery - 450+ self-contained applications",
    "url": "https://github.com/kody-w/localFirstTools-main",
    "site": "https://kody-w.github.io/localFirstTools-main/",
-   "last_push": "2026-12-01"
-  },
-  {
-   "name": "localtoolsdev",
-   "area": "tools",
-   "description": "v",
-   "url": "https://github.com/kody-w/localtoolsdev",
-   "site": null,
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-02"
   },
   {
    "name": "localFirstTools",
@@ -1568,7 +1560,15 @@
    "description": "localFirstTools",
    "url": "https://github.com/kody-w/localFirstTools",
    "site": "https://kody-w.github.io/localFirstTools/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-02"
+  },
+  {
+   "name": "localtoolsdev",
+   "area": "tools",
+   "description": "v",
+   "url": "https://github.com/kody-w/localtoolsdev",
+   "site": null,
+   "last_push": "2026-12-02"
   },
   {
    "name": "shared-presents",
@@ -1659,20 +1659,20 @@
    "last_push": "2026-09-14"
   },
   {
-   "name": "AINexus",
-   "area": "more",
-   "description": "AI Nexus",
-   "url": "https://github.com/kody-w/AINexus",
-   "site": "https://kody-w.github.io/AINexus/",
-   "last_push": "2026-11-30"
-  },
-  {
    "name": "base",
    "area": "more",
    "description": "base",
    "url": "https://github.com/kody-w/base",
    "site": "https://kody-w.github.io/base/",
-   "last_push": "2026-11-30"
+   "last_push": "2026-12-01"
+  },
+  {
+   "name": "AINexus",
+   "area": "more",
+   "description": "AI Nexus",
+   "url": "https://github.com/kody-w/AINexus",
+   "site": "https://kody-w.github.io/AINexus/",
+   "last_push": "2026-12-01"
   },
   {
    "name": "panache",

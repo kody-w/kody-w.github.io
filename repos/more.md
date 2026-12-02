@@ -2,8 +2,8 @@
 
 Generated from the public repo list. Newest work first. Read a repo's own AGENTS.md or CLAUDE.md before changing it.
 
-- AINexus (AI Nexus): clone https://github.com/kody-w/AINexus. Live: https://kody-w.github.io/AINexus/.
 - base (base): clone https://github.com/kody-w/base. Live: https://kody-w.github.io/base/.
+- AINexus (AI Nexus): clone https://github.com/kody-w/AINexus. Live: https://kody-w.github.io/AINexus/.
 - panache (Panache — RTS Belle Époque pour mobile (adaptation française de Battle Drones)): clone https://github.com/kody-w/panache. Quiet for over a month; pull before trusting it.
 - TheMatrix (TheMatrix): clone https://github.com/kody-w/TheMatrix. Live: https://kody-w.github.io/TheMatrix/. Quiet for over a month; pull before trusting it.
 - dial-2035 (no description): clone https://github.com/kody-w/dial-2035. Live: https://kody-w.github.io/dial-2035/. Quiet for over a month; pull before trusting it.
