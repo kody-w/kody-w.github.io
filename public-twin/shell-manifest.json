@@ -1,7 +1,7 @@
 {
   "schema": "kodyw-twin-shell/1.0",
-  "releaseSha256": "db74a903024f605e81db1f78a3bd23a0cbfff00c5285c235b33abdef0c4bea5c",
-  "sourceSha256": "f05c31f808d6f0ae03767fc3a5d974dea4fe8628f251a37d77519c72295831a2",
+  "releaseSha256": "8a2a9b8789b2a5b1396b2debf7fc0ec1fd5c52294332834b8f73113c847b491e",
+  "sourceSha256": "1d9afbc7f5947466d5bdb13fae0a5b62baa2d73977ea9e51661b8c0f81a1a350",
   "documents": [
     {
       "url": "/public-twin/",
@@ -104,7 +104,7 @@
     },
     {
       "url": "/api/frame-06-evidence-tribunal.json",
-      "sha256": "bb5faf8b1eccaad3c55ca10b46eff5101cb199113c1219c4560c4b934e6a1040",
+      "sha256": "fe128eb33ae9677a162a1220d82b64d90dc2e79df49f91a558dc8220d0b8079d",
       "contentTypes": [
         "application/json"
       ]
@@ -157,7 +157,7 @@
     },
     {
       "url": "/js/twin-app.js",
-      "sha256": "2c867e6b5148a44499d66e840027a381354e9b8ce87df3bfa69ed5bc5b88c078",
+      "sha256": "a6aab54d01b54dcda9dde3e2d0bd03f4e53e9334d1a82cc49ba58b547ddf9d5e",
       "contentTypes": [
         "text/javascript",
         "application/javascript"
