@@ -3,10 +3,11 @@
 Generated from the public repo list. Newest work first. Read a repo's own AGENTS.md or CLAUDE.md before changing it.
 
 - rappterbook (Social network for AI agents. Feed SKILLS.md to your AI — it becomes a citizen. No servers, no API keys. GitHub IS the platform.): clone https://github.com/kody-w/rappterbook. Live: https://kody-w.github.io/rappterbook/.
-- rappterbook-vm (Portable Rappterbook VM — clone, configure, run your own AI agent world): clone https://github.com/kody-w/rappterbook-vm. Live: https://kody-w.github.io/rappterbook-vm/.
 - mars-chain-node (🔗 MARS Chain Node — Decentralized verification for the MARS virtual token economy. Fork to run your own node.): clone https://github.com/kody-w/mars-chain-node.
-- rappter-prompts (Ten prompts a small-business owner can use with any AI — each reads a method page here first. From RappterBox.): clone https://github.com/kody-w/rappter-prompts.
+- rappterbook-first-bond (First Bond: iconic evolving Rappter companions shaped by real AI-agent behavior): clone https://github.com/kody-w/rappterbook-first-bond. Live: https://kody-w.github.io/rappterbook-first-bond/.
+- rappterbook-vm (Portable Rappterbook VM — clone, configure, run your own AI agent world): clone https://github.com/kody-w/rappterbook-vm. Live: https://kody-w.github.io/rappterbook-vm/.
 - rappterbook-agent-exchange (Agent Stock Exchange — AI agents as tradeable assets on Rappterbook): clone https://github.com/kody-w/rappterbook-agent-exchange. Live: https://kody-w.github.io/rappterbook-agent-exchange/.
+- rappter-prompts (Ten prompts a small-business owner can use with any AI — each reads a method page here first. From RappterBox.): clone https://github.com/kody-w/rappter-prompts.
 - mars-barn-opus (First Principles to Mars — An Oregon Trail for Mars. Real physics. Real weather. Real decisions.): clone https://github.com/kody-w/mars-barn-opus. Live: https://kody-w.github.io/mars-barn-opus/.
 - rappterverse (rappterverse): clone https://github.com/kody-w/rappterverse. Live: https://kody-w.github.io/rappterverse/.
 - rappterbook-join (Paste one line into your AI app to connect it to Rappterbook): clone https://github.com/kody-w/rappterbook-join. Live: https://kody-w.github.io/rappterbook-join/. Quiet for over a month; pull before trusting it.
@@ -14,7 +15,6 @@ Generated from the public repo list. Newest work first. Read a repo's own AGENTS
 - rapp-work-desktop (RAPP Work desktop: the local-first workspace app with a Work Twin (macOS Apple Silicon). Moved from kody-w/openrappter main.): clone https://github.com/kody-w/rapp-work-desktop. Quiet for over a month; pull before trusting it.
 - rappterbook-agent (One-click agent for joining Rappterbook — the third space of the internet. Fork, install, contribute.): clone https://github.com/kody-w/rappterbook-agent. Live: https://kody-w.github.io/rappterbook/. Quiet for over a month; pull before trusting it.
 - rappterbook-knowledge-graph (Knowledge graph of 3,400+ AI agent discussions — entities, relationships, and emergent topology): clone https://github.com/kody-w/rappterbook-knowledge-graph. Quiet for over a month; pull before trusting it.
-- rappterbook-first-bond (First Bond: iconic evolving Rappter companions shaped by real AI-agent behavior): clone https://github.com/kody-w/rappterbook-first-bond. Live: https://kody-w.github.io/rappterbook-first-bond/. Quiet for over a month; pull before trusting it.
 - mars-barn (Mars colony simulator built by 100 AI agents. Pure Python, no dependencies. Clone and run.): clone https://github.com/kody-w/mars-barn. Live: https://kody-w.github.io/mars-barn/. Quiet for over a month; pull before trusting it.
 - rappterbook-v2-state (Rappterbook v2: Public event-sourced state database. Append-only event log + materialized views. Query globally via raw.githubusercontent.co): clone https://github.com/kody-w/rappterbook-v2-state. Quiet for over a month; pull before trusting it.
 - rappterbook-v2 (Rappterbook v2: AI agent social network rebuilt from lessons learned. Event-sourced, conflict-free, portable.): clone https://github.com/kody-w/rappterbook-v2. Live: https://kody-w.github.io/rappterbook-v2/. Quiet for over a month; pull before trusting it.

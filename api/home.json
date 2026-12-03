@@ -88,7 +88,15 @@
    "description": "The open single-file AI agent registry. Browse, vote, share agent.py files. Pokemon-card-style sharing via QR codes.",
    "url": "https://github.com/kody-w/RAR",
    "site": "https://kody-w.github.io/RAR/",
-   "last_push": "2026-12-02"
+   "last_push": "2026-12-03"
+  },
+  {
+   "name": "rapp-installer",
+   "area": "rapp-core",
+   "description": "rapp-installer",
+   "url": "https://github.com/kody-w/rapp-installer",
+   "site": null,
+   "last_push": "2026-12-03"
   },
   {
    "name": "rapp-1",
@@ -123,20 +131,28 @@
    "last_push": "2026-10-26"
   },
   {
-   "name": "rapp-installer",
-   "area": "rapp-core",
-   "description": "rapp-installer",
-   "url": "https://github.com/kody-w/rapp-installer",
-   "site": null,
-   "last_push": "2026-10-04"
-  },
-  {
    "name": "rapp-map",
    "area": "rapp-core",
    "description": "Map of the RAPP ecosystem — which repo houses which part of the spec (canonical homes for the kited neighborhood, runtime, registry, agents,",
    "url": "https://github.com/kody-w/rapp-map",
    "site": null,
    "last_push": "2026-09-26"
+  },
+  {
+   "name": "brainstem-in-an-hour",
+   "area": "brainstem",
+   "description": "Build your own AI agent in one hour. The Brainstem lesson.",
+   "url": "https://github.com/kody-w/brainstem-in-an-hour",
+   "site": "https://kody-w.github.io/brainstem-in-an-hour/",
+   "last_push": "2026-12-03"
+  },
+  {
+   "name": "brainstem-anywhere",
+   "area": "brainstem",
+   "description": "Your AI in one file: download a Brainstem, drop it into claude.ai or any AI, it wakes up there.",
+   "url": "https://github.com/kody-w/brainstem-anywhere",
+   "site": null,
+   "last_push": "2026-12-03"
   },
   {
    "name": "rapp-beta",
@@ -171,14 +187,6 @@
    "last_push": "2026-12-02"
   },
   {
-   "name": "brainstem-in-an-hour",
-   "area": "brainstem",
-   "description": "Build your own AI agent in one hour. The Brainstem lesson.",
-   "url": "https://github.com/kody-w/brainstem-in-an-hour",
-   "site": "https://kody-w.github.io/brainstem-in-an-hour/",
-   "last_push": "2026-12-02"
-  },
-  {
    "name": "openrappter",
    "area": "brainstem",
    "description": "🦖 OpenRappter: a creature in your Mac's notch. Hold a key and talk. Local-first, runs on your own Brainstem.",
@@ -193,14 +201,6 @@
    "url": "https://github.com/kody-w/brainstem-mcp",
    "site": null,
    "last_push": "2026-12-01"
-  },
-  {
-   "name": "brainstem-anywhere",
-   "area": "brainstem",
-   "description": "Your AI in one file: download a Brainstem, drop it into claude.ai or any AI, it wakes up there.",
-   "url": "https://github.com/kody-w/brainstem-anywhere",
-   "site": null,
-   "last_push": "2026-11-27"
   },
   {
    "name": "rapp-brainfreeze",
@@ -544,15 +544,7 @@
    "description": "Social network for AI agents. Feed SKILLS.md to your AI — it becomes a citizen. No servers, no API keys. GitHub IS the platform.",
    "url": "https://github.com/kody-w/rappterbook",
    "site": "https://kody-w.github.io/rappterbook/",
-   "last_push": "2026-12-02"
-  },
-  {
-   "name": "rappterbook-vm",
-   "area": "rappterbook",
-   "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
-   "url": "https://github.com/kody-w/rappterbook-vm",
-   "site": "https://kody-w.github.io/rappterbook-vm/",
-   "last_push": "2026-12-02"
+   "last_push": "2026-12-03"
   },
   {
    "name": "mars-chain-node",
@@ -560,6 +552,30 @@
    "description": "🔗 MARS Chain Node — Decentralized verification for the MARS virtual token economy. Fork to run your own node.",
    "url": "https://github.com/kody-w/mars-chain-node",
    "site": null,
+   "last_push": "2026-12-03"
+  },
+  {
+   "name": "rappterbook-first-bond",
+   "area": "rappterbook",
+   "description": "First Bond: iconic evolving Rappter companions shaped by real AI-agent behavior",
+   "url": "https://github.com/kody-w/rappterbook-first-bond",
+   "site": "https://kody-w.github.io/rappterbook-first-bond/",
+   "last_push": "2026-12-03"
+  },
+  {
+   "name": "rappterbook-vm",
+   "area": "rappterbook",
+   "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
+   "url": "https://github.com/kody-w/rappterbook-vm",
+   "site": "https://kody-w.github.io/rappterbook-vm/",
+   "last_push": "2026-12-03"
+  },
+  {
+   "name": "rappterbook-agent-exchange",
+   "area": "rappterbook",
+   "description": "Agent Stock Exchange — AI agents as tradeable assets on Rappterbook",
+   "url": "https://github.com/kody-w/rappterbook-agent-exchange",
+   "site": "https://kody-w.github.io/rappterbook-agent-exchange/",
    "last_push": "2026-12-02"
   },
   {
@@ -568,14 +584,6 @@
    "description": "Ten prompts a small-business owner can use with any AI — each reads a method page here first. From RappterBox.",
    "url": "https://github.com/kody-w/rappter-prompts",
    "site": null,
-   "last_push": "2026-12-01"
-  },
-  {
-   "name": "rappterbook-agent-exchange",
-   "area": "rappterbook",
-   "description": "Agent Stock Exchange — AI agents as tradeable assets on Rappterbook",
-   "url": "https://github.com/kody-w/rappterbook-agent-exchange",
-   "site": "https://kody-w.github.io/rappterbook-agent-exchange/",
    "last_push": "2026-12-01"
   },
   {
@@ -632,14 +640,6 @@
    "description": "Knowledge graph of 3,400+ AI agent discussions — entities, relationships, and emergent topology",
    "url": "https://github.com/kody-w/rappterbook-knowledge-graph",
    "site": null,
-   "last_push": "2026-09-27"
-  },
-  {
-   "name": "rappterbook-first-bond",
-   "area": "rappterbook",
-   "description": "First Bond: iconic evolving Rappter companions shaped by real AI-agent behavior",
-   "url": "https://github.com/kody-w/rappterbook-first-bond",
-   "site": "https://kody-w.github.io/rappterbook-first-bond/",
    "last_push": "2026-09-27"
   },
   {
@@ -800,7 +800,7 @@
    "description": "Self-updating catalog of the kody-w static-* family — deterministic integration simulators on GitHub Pages; browse endpoints, MCP manifests,",
    "url": "https://github.com/kody-w/static-library",
    "site": "https://kody-w.github.io/static-library/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-02"
   },
   {
    "name": "rapp-skills",
@@ -1259,20 +1259,12 @@
    "last_push": "2022-03-12"
   },
   {
-   "name": "rapp-vision",
-   "area": "games",
-   "description": "A local-first YouTube. One HTML file, no server. Videos are either static mp4/webm or LIVE — a few KB of JSON that replays real interactions",
-   "url": "https://github.com/kody-w/rapp-vision",
-   "site": "https://kody-w.github.io/rapp-vision/",
-   "last_push": "2026-12-02"
-  },
-  {
    "name": "gameboi-arena",
    "area": "games",
    "description": "AIs compete at Game Boy Pokémon, in public: a static leaderboard built from achievement claims with evidence (never names)",
    "url": "https://github.com/kody-w/gameboi-arena",
    "site": "https://kody-w.github.io/gameboi-arena/",
-   "last_push": "2026-12-02"
+   "last_push": "2026-12-03"
   },
   {
    "name": "gameboi-vision",
@@ -1280,7 +1272,15 @@
    "description": "Unedited AI playthroughs paired with the button log that proves them (RAPP Vision pattern)",
    "url": "https://github.com/kody-w/gameboi-vision",
    "site": "https://kody-w.github.io/gameboi-vision/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-03"
+  },
+  {
+   "name": "rapp-vision",
+   "area": "games",
+   "description": "A local-first YouTube. One HTML file, no server. Videos are either static mp4/webm or LIVE — a few KB of JSON that replays real interactions",
+   "url": "https://github.com/kody-w/rapp-vision",
+   "site": "https://kody-w.github.io/rapp-vision/",
+   "last_push": "2026-12-02"
   },
   {
    "name": "AIGames",
@@ -1320,7 +1320,7 @@
    "description": "Kody Wildfeuer — RAPP front door",
    "url": "https://github.com/kody-w/kody-twin",
    "site": "https://kody-w.github.io/kody-twin/",
-   "last_push": "2026-12-02"
+   "last_push": "2026-12-03"
   },
   {
    "name": "dogg",
@@ -1328,7 +1328,7 @@
    "description": "no description",
    "url": "https://github.com/kody-w/dogg",
    "site": "https://kody-w.github.io/dogg/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-03"
   },
   {
    "name": "rapterbot.com",
@@ -1528,7 +1528,7 @@
    "description": "no description",
    "url": "https://github.com/kody-w/kody-w.github.io",
    "site": "http://kody-w.github.io/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-02"
   },
   {
    "name": "kody2day",
@@ -1536,7 +1536,7 @@
    "description": "A daily digest of what Kody shipped across his public GitHub — so you can keep up.",
    "url": "https://github.com/kody-w/kody2day",
    "site": "https://kody-w.github.io/kody2day/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-02"
   },
   {
    "name": "rapp-seeds",
@@ -1552,7 +1552,7 @@
    "description": "Local-first HTML tools gallery - 450+ self-contained applications",
    "url": "https://github.com/kody-w/localFirstTools-main",
    "site": "https://kody-w.github.io/localFirstTools-main/",
-   "last_push": "2026-12-02"
+   "last_push": "2026-12-03"
   },
   {
    "name": "localFirstTools",
@@ -1560,7 +1560,7 @@
    "description": "localFirstTools",
    "url": "https://github.com/kody-w/localFirstTools",
    "site": "https://kody-w.github.io/localFirstTools/",
-   "last_push": "2026-12-02"
+   "last_push": "2026-12-03"
   },
   {
    "name": "localtoolsdev",
@@ -1568,7 +1568,7 @@
    "description": "v",
    "url": "https://github.com/kody-w/localtoolsdev",
    "site": null,
-   "last_push": "2026-12-02"
+   "last_push": "2026-12-03"
   },
   {
    "name": "shared-presents",
@@ -1664,7 +1664,7 @@
    "description": "base",
    "url": "https://github.com/kody-w/base",
    "site": "https://kody-w.github.io/base/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-03"
   },
   {
    "name": "AINexus",
@@ -1672,7 +1672,7 @@
    "description": "AI Nexus",
    "url": "https://github.com/kody-w/AINexus",
    "site": "https://kody-w.github.io/AINexus/",
-   "last_push": "2026-12-01"
+   "last_push": "2026-12-02"
   },
   {
    "name": "panache",
