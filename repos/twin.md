@@ -5,7 +5,7 @@ Generated from the public repo list. Newest work first. Read a repo's own AGENTS
 - kody-twin (Kody Wildfeuer — RAPP front door): clone https://github.com/kody-w/kody-twin. Live: https://kody-w.github.io/kody-twin/.
 - dogg (no description): clone https://github.com/kody-w/dogg. Live: https://kody-w.github.io/dogg/.
 - rapterbot.com (RapterBot.com public site and privacy-safe autonomous company DOGG): clone https://github.com/kody-w/rapterbot.com. Live: https://kody-w.github.io/rapterbot.com/.
-- frame-chains (no description): clone https://github.com/kody-w/frame-chains. Live: https://kody-w.github.io/frame-chains/.
+- frame-chains (no description): clone https://github.com/kody-w/frame-chains. Live: https://kody-w.github.io/frame-chains/. Quiet for over a month; pull before trusting it.
 - thought-contracts (Thought Contracts: part 3 of the Frame Chains / Living Holograms series): clone https://github.com/kody-w/thought-contracts. Live: https://kody-w.github.io/thought-contracts/. Quiet for over a month; pull before trusting it.
 - twin (twin): clone https://github.com/kody-w/twin. Live: https://kody-w.github.io/twin/. Quiet for over a month; pull before trusting it.
 - dogg-api (Free static JSON API over the DOGG global tick network — per-source time series + latest world state, every row auditable back to the verifi): clone https://github.com/kody-w/dogg-api. Quiet for over a month; pull before trusting it.
