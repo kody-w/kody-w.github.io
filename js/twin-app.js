@@ -4,8 +4,8 @@
   const VERSION = "1.0.0";
   const CORPUS_URL = "/api/twin-corpus.json";
   const PROMPT_URL = "/public-twin/one-sentence-prompt.txt";
-  const EXPECTED_CORPUS_SHA256 = "a4f194b65bf48f9d9f575c1f5f086996010bbc21ea6d6a7881f993825cb43a29";
-  const EXPECTED_SOURCE_MANIFEST_SHA256 = "6d0f2430496f7bb0f25ca6759795c24116095e1a9eab740e4b48cb1732e203e3";
+  const EXPECTED_CORPUS_SHA256 = "4bd741ac262d0f858e8cf629399b28ac65dd1146c4cbbe4c861d5142ff3cd1a3";
+  const EXPECTED_SOURCE_MANIFEST_SHA256 = "ca04fd9bf3e55cde04ac5c9815d94c159c7d1ba230e071619075b0633495e53a";
   const MODE_ACTIONS = Object.freeze({
     answer: "answer.ask",
     evolution: "evolution.compare",
