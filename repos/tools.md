@@ -1,9 +1,10 @@
-# Local-first tools and apps: single-file apps that run in a browser with no server (14 repos)
+# Local-first tools and apps: single-file apps that run in a browser with no server (15 repos)
 
 Generated from the public repo list. Newest work first. Read a repo's own AGENTS.md or CLAUDE.md before changing it.
 
-- localFirstTools-main (Local-first HTML tools gallery - 450+ self-contained applications): clone https://github.com/kody-w/localFirstTools-main. Live: https://kody-w.github.io/localFirstTools-main/.
+- hollybrook-open-courtside (Hollybrook Open: a live pixel-art tennis final in one offline HTML file.): clone https://github.com/kody-w/hollybrook-open-courtside.
 - localFirstTools (localFirstTools): clone https://github.com/kody-w/localFirstTools. Live: https://kody-w.github.io/localFirstTools/.
+- localFirstTools-main (Local-first HTML tools gallery - 450+ self-contained applications): clone https://github.com/kody-w/localFirstTools-main. Live: https://kody-w.github.io/localFirstTools-main/.
 - localtoolsdev (v): clone https://github.com/kody-w/localtoolsdev.
 - shared-presents (RAPP paper, part 4: a conversation that names its abilities): clone https://github.com/kody-w/shared-presents.
 - rapp-monorepo (Every public RAPP repository, captured in one pass, refreshed daily. One clone = the whole estate with no drift.): clone https://github.com/kody-w/rapp-monorepo.

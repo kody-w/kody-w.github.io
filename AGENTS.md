@@ -11,7 +11,7 @@ issues; this file points at them.
 
 ## Other Repos
 
-222 public repos, so one file per area (generated; do not edit by hand):
+223 public repos, so one file per area (generated; do not edit by hand):
 
 - RAPP core (the kernel, the standard and the catalog): see repos/rapp-core.md (7 repos)
 - Brainstem (installing, running, freezing and releasing a Brainstem): see repos/brainstem.md (50 repos)
@@ -22,7 +22,7 @@ issues; this file points at them.
 - Twin, memory and second brain (digital twins, memory and the public second brain): see repos/twin.md (25 repos)
 - Film and media (video, vision and film tools): see repos/media.md (1 repos)
 - Learning and writing (lessons, the blog and the daily digest): see repos/learning.md (3 repos)
-- Local-first tools and apps (single-file apps that run in a browser with no server): see repos/tools.md (14 repos)
+- Local-first tools and apps (single-file apps that run in a browser with no server): see repos/tools.md (15 repos)
 - More (everything that fits no area above): see repos/more.md (25 repos)
 
 ## Rules that hold across every repo
