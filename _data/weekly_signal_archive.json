@@ -1,6 +1,83 @@
 {
   "issues": [
     {
+      "as_of": "2026-12-06",
+      "content_html": "<h1>Weekly Signal — November 30–December 6, 2026</h1><p>0 new archive items, 3 active builds, and a clean-room rebuild of LUMON MDR / Severance Refiner.</p><h2>New in the archive</h2><p>No articles were published during this completed week.</p><h2>Active builds</h2><ul><li><a href=\"https://github.com/kody-w/rapp-skills\">rapp-skills</a> — Portable Agent Skills that convert losslessly to and from single-file agents. One SKILL.md is all a user needs; works in Claude Code and GitHub Copilot CLI with or without a plugin.</li><li><a href=\"https://github.com/kody-w/rapp-installer\">rapp-installer</a> — rapp-installer</li><li><a href=\"https://github.com/kody-w/brainstem-anywhere\">brainstem-anywhere</a> — Your AI in one file: download a Brainstem, drop it into claude.ai or any AI, it wakes up there.</li></ul><h2>Rediscovered</h2><p><a href=\"https://kody-w.github.io/2026/03/01/ai-that-builds-ai-homes/\">AI That Builds Its Own Home: Self-Constructing Codebases</a> — What happens when you give a small group of AI agents a shared repo, each assigned one module, and tell them to build a system?</p><h2>Lost App → clean-room lesson</h2><p><strong>LUMON MDR / Severance Refiner</strong>: A mysterious retro-corporate number game rebuilt as an original deterministic state-machine challenge.</p><p><a href=\"https://kody-w.github.io/learnwithkody/examples/pattern-quota/\">Open the rebuild lesson</a> · <a href=\"https://kody-w.github.io/learnwithkody/demos/365-pattern-quota.html\">Run the local demo</a></p><h2>RAPP Vision brief</h2><p><strong>The strangest lost app asks you to identify numbers that simply feel wrong.</strong></p><p>Reverse-engineering a mysterious selection mechanic into a deterministic state-machine game.</p><p><em>Short:</em> Which of these numbers looks wrong?</p><hr><p><a href=\"https://kody-w.github.io/newsletter/#newsletter-signup\">Subscribe to the next Weekly Signal</a></p>",
+      "date": "2026-12-06T00:00:00",
+      "date_gmt": "2026-12-06T00:00:00",
+      "excerpt": "0 new archive items, 3 active builds, and a clean-room rebuild of LUMON MDR / Severance Refiner.",
+      "issue_id": "2026-W49",
+      "issue_number": 49,
+      "schema": "kodyw-weekly-signal/1.0",
+      "sections": [
+        {
+          "items": [],
+          "kind": "date-edition",
+          "summary": "No articles were published during this completed week.",
+          "title": "No new articles this week",
+          "url": "https://kody-w.github.io/newsletter/"
+        },
+        {
+          "items": [
+            {
+              "name": "rapp-skills",
+              "pushed_at": "2026-12-05T12:24:34Z",
+              "summary": "Portable Agent Skills that convert losslessly to and from single-file agents. One SKILL.md is all a user needs; works in Claude Code and GitHub Copilot CLI with or without a plugin.",
+              "url": "https://github.com/kody-w/rapp-skills"
+            },
+            {
+              "name": "rapp-installer",
+              "pushed_at": "2026-12-03T23:21:25Z",
+              "summary": "rapp-installer",
+              "url": "https://github.com/kody-w/rapp-installer"
+            },
+            {
+              "name": "brainstem-anywhere",
+              "pushed_at": "2026-12-03T07:43:42Z",
+              "summary": "Your AI in one file: download a Brainstem, drop it into claude.ai or any AI, it wakes up there.",
+              "url": "https://github.com/kody-w/brainstem-anywhere"
+            }
+          ],
+          "kind": "active-work",
+          "summary": "The public repositories moving most recently.",
+          "title": "Active builds",
+          "url": "https://kody-w.github.io/work/"
+        },
+        {
+          "kind": "rediscovered",
+          "published": "2026-03-01",
+          "summary": "What happens when you give a small group of AI agents a shared repo, each assigned one module, and tell them to build a system?",
+          "title": "AI That Builds Its Own Home: Self-Constructing Codebases",
+          "url": "https://kody-w.github.io/2026/03/01/ai-that-builds-ai-homes/"
+        },
+        {
+          "demo_url": "https://kody-w.github.io/learnwithkody/demos/365-pattern-quota.html",
+          "historical_title": "LUMON MDR / Severance Refiner",
+          "kind": "lost-app",
+          "lesson_id": "pattern-quota",
+          "lesson_url": "https://kody-w.github.io/learnwithkody/examples/pattern-quota/",
+          "source_url": "https://kodyw.com/wp-content/uploads/2025/03/severance-refiner.html",
+          "summary": "A mysterious retro-corporate number game rebuilt as an original deterministic state-machine challenge.",
+          "title": "Pattern Quota — Rebuild a Mysterious Selection Game"
+        },
+        {
+          "episode_16x9": "Reverse-engineering a mysterious selection mechanic into a deterministic state-machine game.",
+          "hook": "The strangest lost app asks you to identify numbers that simply feel wrong.",
+          "kind": "rapp-vision",
+          "lesson_id": "pattern-quota",
+          "short_9x16": "Which of these numbers looks wrong?"
+        }
+      ],
+      "slug": "weekly-signal-2026-w49",
+      "stats": {
+        "active_builds": 3,
+        "lesson_id": "pattern-quota",
+        "new_articles": 0
+      },
+      "title": "Weekly Signal — November 30–December 6, 2026",
+      "week_start": "2026-11-30"
+    },
+    {
       "as_of": "2026-11-29",
       "content_html": "<h1>Weekly Signal — November 23–29, 2026</h1><p>0 new archive items, 3 active builds, and a clean-room rebuild of Agent Workflow System.</p><h2>New in the archive</h2><p>No articles were published during this completed week.</p><h2>Active builds</h2><ul><li><a href=\"https://github.com/kody-w/rapp-static-apis\">rapp-static-apis</a> — 🗿 rapp-static-api/1.0 — the spec for static APIs built entirely on GitHub raw user data (no server). Reference impl: rapp-god.</li><li><a href=\"https://github.com/kody-w/RAPP-Bible\">RAPP-Bible</a> — One repo. Every RAPP spec. Every entry point. Canonical aggregation site for the RAPP (Rapid Agent Prototype Platform) ecosystem.</li><li><a href=\"https://github.com/kody-w/rapterbot.com\">rapterbot.com</a> — RapterBot.com public site and privacy-safe autonomous company DOGG</li></ul><h2>Rediscovered</h2><p><a href=\"https://kody-w.github.io/2025/09/21/control-plane-sketch/\">When does a script become a control plane?</a> — There is a common shape in scaling stories — a hand-run shell script gets called more and more, until one day a human running it from a laptop is the wrong shape. Here is how to recognize that moment and how to design the smallest possible thing that replaces the human, without overshooting into a Kubernetes operator.</p><h2>Lost App → clean-room lesson</h2><p><strong>Agent Workflow System</strong>: A browser-based agent workflow workshop rebuilt as a safe local simulator that treats imported code only as data.</p><p><a href=\"https://kody-w.github.io/learnwithkody/examples/agent-workflow-lab/\">Open the rebuild lesson</a> · <a href=\"https://kody-w.github.io/learnwithkody/demos/367-agent-workflow-lab.html\">Run the local demo</a></p><h2>RAPP Vision brief</h2><p><strong>This abandoned browser app could compose an entire agent workflow without running a single real agent.</strong></p><p>How to design a visual agent workflow editor without accidentally building a remote-code execution engine.</p><p><em>Short:</em> Three workflow nodes, zero live agents, one complete local simulation.</p><hr><p><a href=\"https://kody-w.github.io/newsletter/#newsletter-signup\">Subscribe to the next Weekly Signal</a></p>",
       "date": "2026-11-29T00:00:00",
