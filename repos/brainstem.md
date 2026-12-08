@@ -4,6 +4,7 @@ Generated from the public repo list. Newest work first. Read a repo's own AGENTS
 
 - brainstem-in-an-hour (Build your own AI agent in one hour. The Brainstem lesson.): clone https://github.com/kody-w/brainstem-in-an-hour. Live: https://kody-w.github.io/brainstem-in-an-hour/.
 - openrappter (🦖 OpenRappter: a creature in your Mac's notch. Hold a key and talk. Local-first, runs on your own Brainstem.): clone https://github.com/kody-w/openrappter. Live: https://kody-w.github.io/openrappter/.
+- RAPP_Store (Public catalog of RAPP rapplications — single-file Python agents that drop into a local brainstem and run. Browse the hosted viewer at kody-): clone https://github.com/kody-w/RAPP_Store. Live: https://kody-w.github.io/RAPP_Store/.
 - brainstem-anywhere (Your AI in one file: download a Brainstem, drop it into claude.ai or any AI, it wakes up there.): clone https://github.com/kody-w/brainstem-anywhere.
 - rapp-beta (RAPP release-train beta ring; seeded from the untouched Grail): clone https://github.com/kody-w/rapp-beta. Live: https://kody-w.github.io/rapp-beta/.
 - rapp-alpha (RAPP release-train alpha ring; seeded from the untouched Grail): clone https://github.com/kody-w/rapp-alpha. Live: https://kody-w.github.io/rapp-alpha/.
@@ -13,7 +14,6 @@ Generated from the public repo list. Newest work first. Read a repo's own AGENTS
 - rapp-brainfreeze (Freeze a running RAPP brainstem and resume it anywhere: a clone from that exact moment, in one self-bootstrapping file.): clone https://github.com/kody-w/rapp-brainfreeze.
 - agent-books (Two K&R-style books, one chapter skeleton: The Brainstem Agent Programming Language and The Claude Agent Programming Language. Fair, cited, ): clone https://github.com/kody-w/agent-books. Quiet for over a month; pull before trusting it.
 - grail-layers (Every Brainstem grail update ships as a layer over the unchanged grail; if a layer fails, plain grail runs.): clone https://github.com/kody-w/grail-layers. Live: https://kody-w.github.io/grail-layers/. Quiet for over a month; pull before trusting it.
-- RAPP_Store (Public catalog of RAPP rapplications — single-file Python agents that drop into a local brainstem and run. Browse the hosted viewer at kody-): clone https://github.com/kody-w/RAPP_Store. Live: https://kody-w.github.io/RAPP_Store/. Quiet for over a month; pull before trusting it.
 - RAPP_Sense_Store (Public catalog of RAPP senses — modular, per-channel output overlays (eli5, headline, voice, twin, ...) that drop into a brainstem's utils/s): clone https://github.com/kody-w/RAPP_Sense_Store. Live: https://kody-w.github.io/RAPP_Sense_Store/. Quiet for over a month; pull before trusting it.
 - llm-brainstem (Your RAPP Brainstem, agents included, as a model inside the llm CLI): clone https://github.com/kody-w/llm-brainstem. Quiet for over a month; pull before trusting it.
 - rappmcp (The full RAPP ecosystem as one MCP server: every agent.py is a tool. A Brainstem distro on the unchanged grail.): clone https://github.com/kody-w/rappmcp. Quiet for over a month; pull before trusting it.
