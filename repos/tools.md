@@ -7,7 +7,7 @@ Generated from the public repo list. Newest work first. Read a repo's own AGENTS
 - localtoolsdev (v): clone https://github.com/kody-w/localtoolsdev.
 - hollybrook-open-courtside (Hollybrook Open: a live pixel-art tennis final in one offline HTML file.): clone https://github.com/kody-w/hollybrook-open-courtside.
 - shared-presents (RAPP paper, part 4: a conversation that names its abilities): clone https://github.com/kody-w/shared-presents.
-- rapp-monorepo (Every public RAPP repository, captured in one pass, refreshed daily. One clone = the whole estate with no drift.): clone https://github.com/kody-w/rapp-monorepo.
+- rapp-monorepo (Every public RAPP repository, captured in one pass, refreshed daily. One clone = the whole estate with no drift.): clone https://github.com/kody-w/rapp-monorepo. Quiet for over a month; pull before trusting it.
 - rapp-work (RAPP Work — open business collaboration and compliance profiles for RAPP/1): clone https://github.com/kody-w/rapp-work. Quiet for over a month; pull before trusting it.
 - rapp-distro (no description): clone https://github.com/kody-w/rapp-distro. Quiet for over a month; pull before trusting it.
 - screenshot-to-plane-of-focus (Screenshot to X: one screenshot in, a working interactive three.js app out. X = The Plane of Focus. The process, the tools, the 21-round mea): clone https://github.com/kody-w/screenshot-to-plane-of-focus. Live: https://kody-w.github.io/screenshot-to-plane-of-focus/. Quiet for over a month; pull before trusting it.

@@ -1,9 +1,10 @@
-# Brainstem: installing, running, freezing and releasing a Brainstem (50 repos)
+# Brainstem: installing, running, freezing and releasing a Brainstem (51 repos)
 
 Generated from the public repo list. Newest work first. Read a repo's own AGENTS.md or CLAUDE.md before changing it.
 
 - openrappter (🦖 OpenRappter: a creature in your Mac's notch. Hold a key and talk. Local-first, runs on your own Brainstem.): clone https://github.com/kody-w/openrappter. Live: https://kody-w.github.io/openrappter/.
 - brainstem-in-an-hour (Build your own AI agent in one hour. The Brainstem lesson.): clone https://github.com/kody-w/brainstem-in-an-hour. Live: https://kody-w.github.io/brainstem-in-an-hour/.
+- brainstem-controllers (RAPP paper part 5: Brainstem controllers. Every job ends as an agent file with a checked action, and the record it leaves is where the next ): clone https://github.com/kody-w/brainstem-controllers.
 - RAPP_Store (Public catalog of RAPP rapplications — single-file Python agents that drop into a local brainstem and run. Browse the hosted viewer at kody-): clone https://github.com/kody-w/RAPP_Store. Live: https://kody-w.github.io/RAPP_Store/.
 - brainstem-anywhere (Your AI in one file: download a Brainstem, drop it into claude.ai or any AI, it wakes up there.): clone https://github.com/kody-w/brainstem-anywhere.
 - rapp-beta (RAPP release-train beta ring; seeded from the untouched Grail): clone https://github.com/kody-w/rapp-beta. Live: https://kody-w.github.io/rapp-beta/.
