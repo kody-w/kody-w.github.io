@@ -6,8 +6,6 @@ tags: [file-sharing, sha256, content-addressing, static-hosting, simplicity]
 description: "Drop a file in the browser. Hash it with SHA-256. Push it via a public-CDN-backed git host. The hash is the URL. Verification is mathematical. No servers, no IPFS, no blockchain."
 ---
 
-# Content-addressed file sharing in 200 lines, no servers
-
 ## The premise
 
 I want to share a file with you. Not a link to a service that hosts the file. Not a message containing the file as an attachment. Not a torrent hash that requires a swarm to be online. The file itself, addressed by its contents, verifiable without trust, retrievable without a server I operate.

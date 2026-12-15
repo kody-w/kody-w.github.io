@@ -6,8 +6,6 @@ tags: [ai-systems, architecture, distributed-systems, file-io, multi-agent]
 description: "AI doesn't stream thoughts the way humans do. It writes a pile of bytes, the pile sits inert on disk, then another model reads the pile and thinks. The static pile is the architecture of machine cognition at every scale — local filesystem, shared state directory, public CDN."
 ---
 
-# AI cognition is file I/O: why machine thought is a static pile and three places it operates
-
 Here is the fundamental thing about how AI thinks that almost nobody talks about: it doesn't stream.
 
 Humans stream. You're streaming right now. Your eyes scan these words and your brain processes them in a continuous flow — photons hitting the retina, electrical signals propagating through neurons, meaning emerging in real time. Interrupt the stream and the thought dies. You can't pause a human thought mid-sentence and resume it next Tuesday. The stream *is* the thinking. Without the stream, there is no thought.

@@ -3,6 +3,6 @@ layout: null
 ---
 [
 {% for post in site.posts %}
-{"title":{{ post.title | jsonify }},"url":"{{ post.url }}","date":"{{ post.date | date: "%b %-d, %Y" }}","excerpt":{{ post.excerpt | strip_html | truncatewords: 40 | jsonify }}}{% unless forloop.last %},{% endunless %}
+{"title":{{ post.title | jsonify }},{% if post.former_title %}"former_title":{{ post.former_title | jsonify }},{% endif %}"url":"{{ post.url }}","date":"{{ post.date | date: "%b %-d, %Y" }}","excerpt":{{ post.excerpt | strip_html | truncatewords: 40 | jsonify }}}{% unless forloop.last %},{% endunless %}
 {% endfor %}
 ]

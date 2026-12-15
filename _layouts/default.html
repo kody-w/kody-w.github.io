@@ -55,6 +55,9 @@
         <a class="page-link" href="/">Blog</a>
         <a class="page-link" href="/start/">Start Here</a>
         <a class="page-link" href="/work/">Work</a>
+        <details class="nav-more">
+        <summary class="page-link">More</summary>
+        <div class="nav-links">
         <a class="page-link" href="/lost-apps/">Lost Apps</a>
         <a class="page-link" href="/papers/">Papers</a>
         <a class="page-link" href="/learnwithkody/">Learn with Kody</a>
@@ -64,12 +67,13 @@
         <a class="page-link" href="/public-twin/">Ask Twin</a>
         <a class="page-link newsletter-link" href="{{ site.newsletter_url }}">Newsletter</a>
         <a class="page-link" href="/about/">About</a>
+        </div>
+        </details>
+        {% unless page.offline_shell %}
+        <button class="page-link search-open" type="button" id="search-open" aria-haspopup="dialog" aria-controls="search-overlay" hidden>Search</button>
+        {% endunless %}
         <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">
-          {% if page.offline_shell %}
           <span aria-hidden="true">◐</span>
-          {% else %}
-          <i class="fas fa-moon"></i>
-          {% endif %}
         </button>
       </div>
     </nav>
@@ -78,17 +82,17 @@
 
 {% unless page.offline_shell %}
 <!-- Search overlay -->
-<div class="search-overlay" id="search-overlay">
+<dialog class="search-overlay" id="search-overlay" aria-label="Search the blog">
   <div class="search-container">
     <div class="search-input-wrap">
       <i class="fas fa-search"></i>
       <input type="text" id="search-input" aria-label="Search posts" placeholder="Search posts..." autocomplete="off">
-      <kbd>Esc</kbd>
+      <button type="button" id="search-close">Close</button>
     </div>
-    {% endunless %}
-    <div id="search-results" class="search-results"></div>
+    <div id="search-results" class="search-results" aria-live="polite"></div>
   </div>
-</div>
+</dialog>
+{% endunless %}
 
 <div class="page-content">
   <div class="wrap">

@@ -6,8 +6,6 @@ tags: [copilot, ai-execution, autopilot, developer-tools, tutorial]
 description: "copilot -p 'your task' --yolo --autopilot. Autonomous, parallel execution. Feed COPILOT_SKILLS.md to any AI and it knows how to run anything."
 ---
 
-# Continuous AI Execution: One Command That Changes Everything
-
 **Kody Wildfeuer** -- March 30, 2026
 
 > **Disclaimer:** This is a personal project built entirely on my own time.

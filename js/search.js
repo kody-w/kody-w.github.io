@@ -4,22 +4,43 @@
   var input = document.getElementById('search-input');
   var resultsContainer = document.getElementById('search-results');
   var posts = [];
+  var trigger = document.getElementById('search-open');
+  if (!overlay || !overlay.showModal || !trigger) return;
+  trigger.hidden = false;
+  var more = document.querySelector('.nav-more');
+  if (more) {
+    document.addEventListener('click', function (event) {
+      if (!more.contains(event.target)) more.open = false;
+    });
+    document.addEventListener('keydown', function (event) {
+      if (more.open && event.key === 'Escape') {
+        more.open = false;
+        more.querySelector('summary').focus();
+      }
+    });
+  }
+  trigger.addEventListener('click', openSearch);
+  document.getElementById('search-close').addEventListener('click', closeSearch);
 
   function openSearch() {
-    overlay.classList.add('active');
-    input.focus();
+    if (more) more.open = false;
+    overlay.showModal();
     input.value = '';
-    resultsContainer.textContent = '';
+    input.focus();
+    showMessage('Search titles and opening paragraphs.');
     if (posts.length === 0) loadIndex();
   }
 
   function closeSearch() {
-    overlay.classList.remove('active');
+    overlay.close();
   }
 
   function loadIndex() {
     fetch('/search.json')
-      .then(function (r) { return r.json(); })
+      .then(function (r) {
+        if (!r.ok) throw new Error('Search index unavailable');
+        return r.json();
+      })
       .then(function (data) {
         posts = Array.isArray(data) ? data : [];
         if (input.value) search(input.value);
@@ -75,10 +96,10 @@
   }
 
   function search(query) {
-    if (!query) { resultsContainer.textContent = ''; return; }
-    var terms = query.toLowerCase().split(/\s+/);
+    if (!query.trim()) { showMessage('Search titles and opening paragraphs.'); return; }
+    var terms = query.trim().toLowerCase().split(/\s+/);
     var matches = posts.filter(function (post) {
-      var haystack = [post.title, post.excerpt]
+      var haystack = [post.title, post.former_title, post.excerpt]
         .map(textValue)
         .join(' ')
         .toLowerCase();
@@ -97,11 +118,7 @@
     // Cmd+K or Ctrl+K to open
     if ((e.metaKey || e.ctrlKey) && e.key === 'k') {
       e.preventDefault();
-      overlay.classList.contains('active') ? closeSearch() : openSearch();
-    }
-    // Esc to close
-    if (e.key === 'Escape' && overlay.classList.contains('active')) {
-      closeSearch();
+      overlay.open ? closeSearch() : openSearch();
     }
   });
 

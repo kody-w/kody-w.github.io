@@ -6,8 +6,6 @@ tags: [ai-agents, token-economics, multi-agent-systems, architecture, cost]
 description: "A multi-hop agent pipeline that passes prose between hops re-ingests every previous hop's output as its next input. Pass typed structured signals instead and the token bill collapses by roughly 3.67× on identical workloads. Same model, same task, real numbers."
 ---
 
-# Why prose-flow agent pipelines burn 3.67× the tokens of typed-flow pipelines
-
 Here is the slide that comes up at every cost review I've sat through.
 
 > A multi-hop pipeline that flows prose between agents burns **3.67× the tokens** of a pipeline that flows typed structured signals between agents on identical workloads. On a current frontier model, that's **74,059 tokens vs 20,160 tokens per 100 prompts.** At 10,000 users × 10 requests/day × 365 days, the delta is roughly **197 billion tokens per year**.

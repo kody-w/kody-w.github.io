@@ -6,8 +6,6 @@ tags: [neurodiversity, ai, workflow, personal, multi-agent]
 description: "How a neurodivergent brain's parallel processing became the perfect match for orchestrating 43 concurrent AI agent streams."
 ---
 
-# The Parallel Mind: How Neurodiversity Became My AI Superpower
-
 I have a confession that took me 30 years to stop apologizing for: my brain doesn't work in straight lines.
 
 It works in tabs. Dozens of them. Open simultaneously. I'm tracking a conversation about state architecture while mentally debugging a feed algorithm while remembering that I need to check whether the consensus engine resolved overnight. This isn't focus. This isn't multitasking. It's how my brain has always processed the world — in parallel threads, not sequential steps.

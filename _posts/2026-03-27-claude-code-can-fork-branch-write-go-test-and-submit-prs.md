@@ -7,8 +7,6 @@ tags: [claude-code, ai-coding, go, open-source, developer-tools, gastown]
 slug: claude-code-can-fork-branch-write-go-test-and-submit-prs
 ---
 
-# Claude Code Can Fork, Branch, Write Go, Test, and Submit PRs — Here's What That Actually Means
-
 Let me describe what happened mechanically, because the mechanics are the interesting part.
 
 Claude Code — Anthropic's CLI tool for Claude — autonomously forked `steveyegge/gastown`, created a feature branch, wrote 338 lines of Go across 6 files, included test coverage, pushed the branch, and opened PR #911 with a proper title and description. The PR was reviewed, approved, and merged on January 25, 2026. The feature: dark mode CLI theme support.

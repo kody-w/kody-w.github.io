@@ -123,4 +123,4 @@ The lesson isn't "locks are bad." The lesson is: when your system can tolerate r
 
 ## Read more
 
-- [Worktrees as Apartments: The Good Neighbor Protocol](/2026/04/18/worktrees-as-apartments/) — the etiquette layer that makes recovery rare in practice
+- [The Good Neighbor Protocol](/2026/04/20/agents-and-bots-share-a-repo/) — the etiquette layer that makes recovery rare in practice

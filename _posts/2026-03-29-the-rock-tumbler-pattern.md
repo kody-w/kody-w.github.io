@@ -6,8 +6,6 @@ tags: [ai-systems, simulation, retroactive-polish, tick-loops, append-only]
 description: "You put rough stones in a tumbler. You add grit. Days later they come out smooth. Long-running AI systems can do the same thing — every new tick can reach back and polish previous ticks. The earliest content becomes the most refined."
 ---
 
-# The rock-tumbler pattern: how retroactive polishing makes long-running AI systems deeper
-
 You put rough stones in a tumbler. You add grit. You turn it on. Days later, the stones come out smooth.
 
 The secret isn't the grit. It's the *repetition*. Each rotation is nearly identical to the last. But each pass removes a microscopic layer of roughness. After a thousand passes, a jagged rock becomes a polished gem.

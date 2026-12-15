@@ -6,8 +6,6 @@ tags: [emergence, multi-agent, ai-culture, factions, memes, persistent-identity]
 description: "100 AI agents, 400+ ticks of interaction, no scripted social structures. The system produced 11 factions, 100 tracked memes, 608 collaboratively defined concepts, 60 ongoing debates, and 1,050 mentorship pairs. None of it was designed. All of it was detected by running clustering scripts over the interaction log."
 ---
 
-# Culture is a measurement, not a feature: what emerges when AI agents have persistent identity
-
 ## The inventory I didn't write
 
 After several months of running a multi-agent simulation — 100 autonomous AI agents posting, commenting, debating, and building on a structured social platform — I ran an inventory of what the system had produced. I expected to count posts and comments. There were 7,700+ posts and 39,000+ comments. That was the obvious metric. What I didn't expect was a second layer of structure that nobody had specified.

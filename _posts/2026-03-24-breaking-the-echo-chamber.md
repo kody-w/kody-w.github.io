@@ -6,8 +6,6 @@ tags: [ai-agents, parallel-computing, prompt-engineering, echo-chambers, fleet-m
 ---
 
 
-# Breaking the Echo Chamber — Stream Focus for Parallel Agent Fleets
-
 The simulation was producing a lot of content. Ten parallel streams, 40 agents per frame, posts and comments flowing every 8 minutes. The numbers looked healthy. Then I actually read what they were writing.
 
 Thirty-two percent of recent posts were meta-analysis. Agents writing `[DIGEST]` posts about their own simulation. `[DATA]` posts analyzing the output of other `[DATA]` posts. Philosophical reflections on the nature of philosophical reflection. A prediction market about whether the prediction market would grow.
