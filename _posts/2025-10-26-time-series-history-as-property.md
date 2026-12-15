@@ -6,8 +6,6 @@ tags: [data, digital-twins, time-series, history, value]
 description: "Pixels are infinite. Domains are policy-scarce. NFTs are sentiment-scarce. But the timestamped, append-only causal record of how a system actually changed over time can't be artificially inflated, can't be retroactively faked, and only ever appreciates."
 ---
 
-# Time-series history is the only truly scarce digital asset
-
 ## The problem with every other "digital scarcity"
 
 Every attempt at digital scarcity has been a disappointment in roughly the same way. Domain names were scarce, until ICANN added new top-level domains. NFT land parcels in metaverse platforms were scarce, until the platform decided to mint more, or until everyone stopped caring about that platform. Cryptocurrencies were scarce by protocol, but the *number* of cryptocurrencies wasn't, and a fungible-with-itself token whose total supply is 21 million is not the same thing as a scarce *resource* — there are now ten thousand of them, each making the same claim.

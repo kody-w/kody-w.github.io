@@ -21,4 +21,14 @@ layout: default
   {{ content }}
   </article>
 
+  <nav class="reading-links" aria-label="Keep reading">
+    <a href="/#blog-{{ page.date | date: '%Y-%m-%d' }}">Back to the archive</a>
+    {% if page.previous %}
+      <a href="{{ page.previous.url }}" rel="prev"><small>Earlier essay</small>{{ page.previous.title | escape }}</a>
+    {% endif %}
+    {% if page.next %}
+      <a href="{{ page.next.url }}" rel="next"><small>Newer essay</small>{{ page.next.title | escape }}</a>
+    {% endif %}
+  </nav>
+
 </div>

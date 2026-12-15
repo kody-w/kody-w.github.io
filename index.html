@@ -1,44 +1,34 @@
 ---
 layout: default
 ---
-<style>
-  .home-stream-switcher { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .home-stream-brainstem { background: linear-gradient(145deg, rgba(15, 118, 110, 0.14), var(--home-card) 72%); }
-  @media (max-width: 720px) { .home-stream-switcher { grid-template-columns: 1fr; } }
-</style>
 <main class="home">
   <header class="home-hero" aria-labelledby="home-heading">
-    <p class="home-eyebrow">Choose where to go</p>
-    <h1 id="home-heading">Read the ideas. Build the systems.</h1>
-    <p class="home-intro">
-      Follow a guided Start Here path, read the complete Blog feed, or browse
-      the Learn with Kody catalog for exact prompts, source, and live examples.
-    </p>
+    {% assign latest = site.posts.first %}
+    {% if latest %}
+      <p class="home-eyebrow">Latest essay &nbsp; / &nbsp; <time datetime="{{ latest.date | date_to_xmlschema }}">{{ latest.date | date: "%B %-d, %Y" }}</time></p>
+      <h1 id="home-heading"><a href="{{ latest.url }}">{{ latest.title | escape }}</a></h1>
+      <p class="home-intro">{{ latest.description | default: latest.excerpt | strip_html | strip | truncatewords: 46 | escape }}</p>
+      <a class="read-latest" href="{{ latest.url }}">Read the essay <span aria-hidden="true">→</span></a>
+    {% else %}
+      <h1 id="home-heading">Read the ideas. Build the systems.</h1>
+    {% endif %}
 
     <nav class="home-stream-switcher" aria-label="Choose a guided path, the Blog, the Learn with Kody catalog, or the Brainstem">
       <a class="home-stream home-stream-start" href="/start/">
-        <span class="home-stream-kicker">New here</span>
         <strong>Start Here</strong>
-        <span>Six guided paths through the ideas, in the order they make sense.</span>
-        <span class="home-stream-action">Choose a path <span aria-hidden="true">→</span></span>
+        <span>Six guided reading paths</span>
       </a>
       <a class="home-stream home-stream-blog" href="#blog">
-        <span class="home-stream-kicker">Read</span>
         <strong>Blog</strong>
-        <span>Essays, field notes, and the complete chronological feed.</span>
-        <span class="home-stream-action">Browse the Blog <span aria-hidden="true">↓</span></span>
+        <span>{{ site.posts.size }} essays and field notes</span>
       </a>
       <a class="home-stream home-stream-learn" href="/learnwithkody/examples/">
-        <span class="home-stream-kicker">Build</span>
-        <strong>Learn with Kody catalog</strong>
-        <span>Vibe-coding examples with the exact prompts behind them.</span>
-        <span class="home-stream-action">Open the catalog <span aria-hidden="true">→</span></span>
+        <strong>Learn with Kody</strong>
+        <span>Live demos and original prompts</span>
       </a>
       <a class="home-stream home-stream-brainstem" href="/brainstem/">
-        <span class="home-stream-kicker">Use</span>
         <strong>Brainstem</strong>
-        <span>Your own agent engine. Pick the AI you use and paste one line to set it up.</span>
-        <span class="home-stream-action">Get your Brainstem <span aria-hidden="true">→</span></span>
+        <span>Set up your own agent engine</span>
       </a>
     </nav>
   </header>
@@ -46,10 +36,14 @@ layout: default
   <section class="home-section home-blog" id="blog" aria-labelledby="blog-heading">
     <header class="home-section-header">
       <div class="home-section-copy">
-        <p class="home-eyebrow">Blog stream</p>
-        <h2 id="blog-heading">Blog</h2>
-        <p>The complete chronological feed stays together here, newest first.</p>
+        <h2 id="blog-heading">The archive</h2>
       </div>
+      <nav class="archive-years" aria-label="Jump to year">
+        {% assign years = site.posts | group_by_exp: "post", "post.date | date: '%Y'" %}
+        {% for year in years %}
+          <a href="#blog-{{ year.items.first.date | date: '%Y-%m-%d' }}">{{ year.name }} <span>({{ year.items.size }})</span></a>
+        {% endfor %}
+      </nav>
     </header>
 
     {% assign date_editions = site.posts | group_by_exp: "post", "post.date | date: '%Y-%m-%d'" %}
@@ -65,7 +59,7 @@ layout: default
             {% for post in edition.items %}
               <li>
                 <article>
-                  <h3><a class="post-link" href="{{ post.url }}">{{ post.title }}</a></h3>
+                  <h3><a class="post-link" href="{{ post.url }}">{{ post.title | escape }}</a></h3>
                 </article>
               </li>
             {% endfor %}

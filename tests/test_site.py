@@ -2388,6 +2388,16 @@ def aaa_fps_asset_references(source, suffix):
 
 
 class SiteContentTests(unittest.TestCase):
+    def test_good_neighbor_guide_retains_the_field_note_url(self):
+        old = "2026-04-18-worktrees-as-apartments.md"
+        self.assertFalse((POSTS_DIR / old).exists())
+        redirect, body = parse_front_matter(ROOT / "redirects/worktrees-as-apartments.html")
+        self.assertEqual(redirect["permalink"], "/2026/04/18/worktrees-as-apartments/")
+        self.assertEqual(redirect["destination"], "/2026/04/20/agents-and-bots-share-a-repo/")
+        self.assertIn('href="{{ page.destination }}"', body)
+        guide = POSTS_DIR / "2026-04-20-agents-and-bots-share-a-repo.md"
+        self.assertEqual(len(re.findall(r"^### \d+\.", guide.read_text(), re.MULTILINE)), 8)
+
     def test_expected_posts_exist(self):
         for filename in EXPECTED_POSTS:
             self.assertTrue((POSTS_DIR / filename).exists(), f"Missing {filename}")

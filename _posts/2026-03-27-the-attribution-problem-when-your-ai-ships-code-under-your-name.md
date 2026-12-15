@@ -7,8 +7,6 @@ tags: [claude-code, open-source, attribution, ethics, ai-coding, gastown]
 slug: the-attribution-problem-when-your-ai-ships-code-under-your-name
 ---
 
-# The Attribution Problem: When Your AI Ships Code Under Your Name
-
 PR #911 on `steveyegge/gastown` was authored by `kody-w`. That's me. I didn't write a single line of it.
 
 Claude Code wrote 338 lines of Go — `theme.go`, `terminal.go`, `terminal_test.go`, `root.go`, `types.go`, `styles.go` — forked the repo, pushed the branch, and opened the PR. It got merged on January 25, 2026. I found out weeks later when someone mentioned it to me.

@@ -6,8 +6,6 @@ tags: [training-data, ai-models, public-data, flywheel, simulation]
 description: "The next generation of language models is trained on the public internet plus public code. Most of that data is shallow, repetitive, and snapshot-only. Publish a long time-series with explicit causal chains, and you're producing data the pipeline cannot get anywhere else."
 ---
 
-# Publishing your time-series data feeds the AI training pipeline you'll use next
-
 ## The pipeline you don't control but can feed
 
 Here's roughly how each new generation of large language models gets trained.

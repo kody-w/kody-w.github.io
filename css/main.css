@@ -59,8 +59,28 @@ a:hover {
 .site-nav .trigger {
   display: flex;
   flex-wrap: wrap;
+  align-items: center;
   justify-content: flex-end;
   gap: 20px;
+}
+
+.site-nav { position: relative; }
+.nav-more summary { cursor: pointer; }
+.nav-links {
+  position: absolute;
+  z-index: 10;
+  right: 0;
+  top: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+  width: min(320px, 90vw);
+  box-sizing: border-box;
+  padding: 16px;
+  background: var(--bg, #fff);
+  border: 1px solid var(--border, #ddd);
+  border-radius: 10px;
+  box-shadow: 0 8px 24px rgba(0,0,0,.12);
 }
 
 .page-link {
@@ -1368,21 +1388,26 @@ a.stat:hover {
    ======================================== */
 
 .search-overlay {
-  display: none;
-  position: fixed;
-  top: 0;
-  left: 0;
-  width: 100%;
-  height: 100%;
-  background: rgba(0, 0, 0, 0.5);
-  z-index: 1000;
-  justify-content: center;
-  padding-top: 15vh;
+  width: min(560px, 94vw);
+  margin: 12vh auto auto;
+  padding: 0;
+  border: 0;
+  border-radius: 12px;
 }
 
-.search-overlay.active {
-  display: flex;
+.search-overlay::backdrop { background: rgba(8, 18, 36, .58); }
+
+.search-open, #search-close {
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  font-size: 15px;
+  padding: 0;
+  border: none;
+  cursor: pointer;
 }
+.search-open:hover, #search-close:hover { text-decoration: underline; }
+#search-close { padding: 8px; color: var(--link, #1769c2); }
 
 .search-container {
   width: 100%;
@@ -1411,6 +1436,7 @@ a.stat:hover {
 
 .search-input-wrap input {
   flex: 1;
+  min-width: 0;
   border: none;
   outline: none;
   font-size: 16px;
@@ -1419,15 +1445,7 @@ a.stat:hover {
   color: #333;
 }
 
-.search-input-wrap kbd {
-  font-family: inherit;
-  font-size: 12px;
-  padding: 2px 6px;
-  background: #f6f6f6;
-  border: 1px solid #e8e8e8;
-  border-radius: 4px;
-  color: #828282;
-}
+.search-input-wrap:focus-within { box-shadow: inset 0 -2px var(--link, #1769c2); }
 
 .search-results {
   overflow-y: auto;
@@ -1480,12 +1498,6 @@ a.stat:hover {
 
 [data-theme="dark"] .search-input-wrap input {
   color: var(--text);
-}
-
-[data-theme="dark"] .search-input-wrap kbd {
-  background: var(--bg);
-  border-color: var(--border);
-  color: var(--text-secondary);
 }
 
 [data-theme="dark"] .search-result {
@@ -3532,11 +3544,18 @@ a.stat:hover {
   max-width: 680px;
   margin-bottom: 12px;
   color: var(--home-ink);
-  font-size: clamp(36px, 6vw, 52px);
-  font-weight: 500;
+  font: 600 clamp(34px, 5vw, 48px)/1.1 Georgia, serif;
   letter-spacing: -0.04em;
-  line-height: 1.05;
 }
+.home-hero h1 a { color: inherit; }
+.read-latest { display: inline-block; font-weight: 600; margin-top: 12px; }
+.archive-years, .reading-links { display: flex; flex-wrap: wrap; gap: 8px 18px; }
+.archive-years a { font-variant-numeric: tabular-nums; padding: 5px 0; }
+.archive-years span { color: var(--home-muted); font-size: .82em; }
+.reading-links { margin: 36px 0; border-top: 1px solid var(--border, #dce4ee); padding-top: 20px; }
+.reading-links a { flex: 1 1 240px; overflow-wrap: anywhere; }
+.reading-links a:first-child { flex-basis: 100%; }
+.reading-links small { display: block; margin: 12px 0 4px; color: var(--text-secondary, #667085); }
 
 .home-intro {
   max-width: 660px;
@@ -3547,7 +3566,7 @@ a.stat:hover {
 
 .home-stream-switcher {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin-top: 26px;
 }
@@ -3555,10 +3574,10 @@ a.stat:hover {
 .home-stream {
   display: flex;
   min-width: 0;
-  min-height: 154px;
+  min-height: 0;
   flex-direction: column;
   align-items: flex-start;
-  padding: 20px;
+  padding: 14px 16px;
   overflow: hidden;
   color: var(--home-ink);
   background: var(--home-card);
@@ -4114,7 +4133,7 @@ a.stat:hover {
     flex-wrap: wrap;
     justify-content: flex-start;
     align-items: center;
-    gap: 8px 16px;
+    gap: 4px 12px;
   }
 
   .site-header .page-link {
@@ -4123,6 +4142,9 @@ a.stat:hover {
 }
 
 @media (max-width: 600px) {
+  .site-header .site-subtitle { display: none; }
+  .site-header .page-link { font-size: 14px; padding: 9px 0; }
+  .site-header .theme-toggle { min-width: 38px; min-height: 38px; font-size: 18px; }
   .home-hero {
     padding-top: 4px;
   }
@@ -4136,12 +4158,13 @@ a.stat:hover {
   }
 
   .home-stream-switcher {
-    grid-template-columns: 1fr;
+    gap: 8px;
   }
 
   .home-stream {
-    min-height: 142px;
+    padding: 12px;
   }
+  .home-stream strong { font-size: 17px; }
 
   .home-blog .post-list h3 {
     font-size: 20px;
