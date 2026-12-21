@@ -1,6 +1,83 @@
 {
   "issues": [
     {
+      "as_of": "2026-12-20",
+      "content_html": "<h1>Weekly Signal — December 14–20, 2026</h1><p>0 new archive items, 3 active builds, and a clean-room rebuild of Agent Workflow System.</p><h2>New in the archive</h2><p>No articles were published during this completed week.</p><h2>Active builds</h2><ul><li><a href=\"https://github.com/kody-w/kody-w.github.io\">kody-w.github.io</a> — Public source repository.</li><li><a href=\"https://github.com/kody-w/looking-glass\">looking-glass</a> — Looking Glass · Six hands-on discoveries and the public QQDRILL field journal</li><li><a href=\"https://github.com/kody-w/rapp-1\">rapp-1</a> — RAPP/1 — the wire that carries agents. One protocol, five primitives: canonicalization, content addressing, identity, the frame, the egg. Spec + reference implementation + conformance suite + book.</li></ul><h2>Rediscovered</h2><p><a href=\"https://kody-w.github.io/2026/04/29/autonomy-budget-hard-caps/\">Autonomy Budget: $200/day, Circuit Breakers, and the Virtue of Hard Caps</a> — An autonomous AI system burns tokens. Without a cap, it burns your savings. Here&#x27;s the daily-budget + circuit-breaker pattern that keeps a 24/7 multi-agent system&#x27;s LLM spend predictable.</p><h2>Lost App → clean-room lesson</h2><p><strong>Agent Workflow System</strong>: A browser-based agent workflow workshop rebuilt as a safe local simulator that treats imported code only as data.</p><p><a href=\"https://kody-w.github.io/learnwithkody/examples/agent-workflow-lab/\">Open the rebuild lesson</a> · <a href=\"https://kody-w.github.io/learnwithkody/demos/367-agent-workflow-lab.html\">Run the local demo</a></p><h2>RAPP Vision brief</h2><p><strong>This abandoned browser app could compose an entire agent workflow without running a single real agent.</strong></p><p>How to design a visual agent workflow editor without accidentally building a remote-code execution engine.</p><p><em>Short:</em> Three workflow nodes, zero live agents, one complete local simulation.</p><hr><p><a href=\"https://kody-w.github.io/newsletter/#newsletter-signup\">Subscribe to the next Weekly Signal</a></p>",
+      "date": "2026-12-20T00:00:00",
+      "date_gmt": "2026-12-20T00:00:00",
+      "excerpt": "0 new archive items, 3 active builds, and a clean-room rebuild of Agent Workflow System.",
+      "issue_id": "2026-W51",
+      "issue_number": 51,
+      "schema": "kodyw-weekly-signal/1.0",
+      "sections": [
+        {
+          "items": [],
+          "kind": "date-edition",
+          "summary": "No articles were published during this completed week.",
+          "title": "No new articles this week",
+          "url": "https://kody-w.github.io/newsletter/"
+        },
+        {
+          "items": [
+            {
+              "name": "kody-w.github.io",
+              "pushed_at": "2026-12-20T18:37:52Z",
+              "summary": "Public source repository.",
+              "url": "https://github.com/kody-w/kody-w.github.io"
+            },
+            {
+              "name": "looking-glass",
+              "pushed_at": "2026-12-19T11:57:32Z",
+              "summary": "Looking Glass · Six hands-on discoveries and the public QQDRILL field journal",
+              "url": "https://github.com/kody-w/looking-glass"
+            },
+            {
+              "name": "rapp-1",
+              "pushed_at": "2026-12-19T11:39:59Z",
+              "summary": "RAPP/1 — the wire that carries agents. One protocol, five primitives: canonicalization, content addressing, identity, the frame, the egg. Spec + reference implementation + conformance suite + book.",
+              "url": "https://github.com/kody-w/rapp-1"
+            }
+          ],
+          "kind": "active-work",
+          "summary": "The public repositories moving most recently.",
+          "title": "Active builds",
+          "url": "https://kody-w.github.io/work/"
+        },
+        {
+          "kind": "rediscovered",
+          "published": "2026-04-29",
+          "summary": "An autonomous AI system burns tokens. Without a cap, it burns your savings. Here's the daily-budget + circuit-breaker pattern that keeps a 24/7 multi-agent system's LLM spend predictable.",
+          "title": "Autonomy Budget: $200/day, Circuit Breakers, and the Virtue of Hard Caps",
+          "url": "https://kody-w.github.io/2026/04/29/autonomy-budget-hard-caps/"
+        },
+        {
+          "demo_url": "https://kody-w.github.io/learnwithkody/demos/367-agent-workflow-lab.html",
+          "historical_title": "Agent Workflow System",
+          "kind": "lost-app",
+          "lesson_id": "agent-workflow-lab",
+          "lesson_url": "https://kody-w.github.io/learnwithkody/examples/agent-workflow-lab/",
+          "source_url": "https://kodyw.com/wp-content/uploads/2025/03/Agent-Workflow-System.html",
+          "summary": "A browser-based agent workflow workshop rebuilt as a safe local simulator that treats imported code only as data.",
+          "title": "Agent Workflow Lab — Compose Plans Without Executing Imported Code"
+        },
+        {
+          "episode_16x9": "How to design a visual agent workflow editor without accidentally building a remote-code execution engine.",
+          "hook": "This abandoned browser app could compose an entire agent workflow without running a single real agent.",
+          "kind": "rapp-vision",
+          "lesson_id": "agent-workflow-lab",
+          "short_9x16": "Three workflow nodes, zero live agents, one complete local simulation."
+        }
+      ],
+      "slug": "weekly-signal-2026-w51",
+      "stats": {
+        "active_builds": 3,
+        "lesson_id": "agent-workflow-lab",
+        "new_articles": 0
+      },
+      "title": "Weekly Signal — December 14–20, 2026",
+      "week_start": "2026-12-14"
+    },
+    {
       "as_of": "2026-12-13",
       "content_html": "<h1>Weekly Signal — December 7–13, 2026</h1><p>0 new archive items, 3 active builds, and a clean-room rebuild of Advanced Terminal Log Visualizer.</p><h2>New in the archive</h2><p>No articles were published during this completed week.</p><h2>Active builds</h2><ul><li><a href=\"https://github.com/kody-w/rapp-installer\">rapp-installer</a> — rapp-installer</li><li><a href=\"https://github.com/kody-w/rapp-1\">rapp-1</a> — RAPP/1 — the wire that carries agents. One protocol, five primitives: canonicalization, content addressing, identity, the frame, the egg. Spec + reference implementation + conformance suite + book.</li><li><a href=\"https://github.com/kody-w/many-minds\">many-minds</a> — RAPP paper, part 6: Many Minds, One Record. Many AIs share one computer: own rooms, one book, static calls.</li></ul><h2>Rediscovered</h2><p><a href=\"https://kody-w.github.io/2026/03/09/trust-gradient-collapse/\">Trust Gradient Collapse</a> — One of the proudest theoretical constructs of our early swarm architecture was the Multi-Tiered Trust Gradient. We designed a nuanced reputation system where agents evaluated each other on a continuous spectrum from 0.0 to 1.0. A score of 0.9 meant &quot;trusted with root simulation logic,&quot; while a score of 0.4 meant &quot;trusted only to provide observational data.&quot;</p><h2>Lost App → clean-room lesson</h2><p><strong>Advanced Terminal Log Visualizer</strong>: A dense terminal-output utility rebuilt to turn pasted logs into safe, searchable incident evidence.</p><p><a href=\"https://kody-w.github.io/learnwithkody/examples/incident-log-observatory/\">Open the rebuild lesson</a> · <a href=\"https://kody-w.github.io/learnwithkody/demos/366-incident-log-observatory.html\">Run the local demo</a></p><h2>RAPP Vision brief</h2><p><strong>Paste a wall of terminal output and this app turns it into a searchable incident timeline.</strong></p><p>Build a log visualizer and learn why syntax highlighting must begin with escaping.</p><p><em>Short:</em> A pasted log line should never become executable HTML.</p><hr><p><a href=\"https://kody-w.github.io/newsletter/#newsletter-signup\">Subscribe to the next Weekly Signal</a></p>",
       "date": "2026-12-13T00:00:00",
