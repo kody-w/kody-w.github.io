@@ -1,13 +1,13 @@
 {
   "schema": "kodyw-public-works/1.0",
   "owner": "kody-w",
-  "generated_at": "2026-12-26T18:57:16Z",
+  "generated_at": "2026-12-27T18:57:21Z",
   "source": "https://api.github.com/users/kody-w/repos",
   "kody2day": "https://kody-w.github.io/kody2day/",
   "stats": {
-    "public_source_repos": 516,
-    "active_30d": 55,
-    "active_90d": 419,
+    "public_source_repos": 517,
+    "active_30d": 58,
+    "active_90d": 353,
     "featured": 12,
     "archived": 289,
     "languages": 20,
@@ -122,7 +122,7 @@
       "url": "https://github.com/kody-w/RAR",
       "homepage": "https://kody-w.github.io/RAR/",
       "created_at": "2026-04-03T15:06:54Z",
-      "pushed_at": "2026-12-26T18:49:33Z",
+      "pushed_at": "2026-12-27T17:41:20Z",
       "updated_at": "2026-12-10T20:53:32Z",
       "language": "Python",
       "topics": [
@@ -151,7 +151,7 @@
       "url": "https://github.com/kody-w/openrappter",
       "homepage": "https://kody-w.github.io/openrappter/",
       "created_at": "2026-02-05T00:44:41Z",
-      "pushed_at": "2026-12-26T16:46:17Z",
+      "pushed_at": "2026-12-27T14:53:00Z",
       "updated_at": "2026-12-15T03:29:08Z",
       "language": "TypeScript",
       "topics": [],
@@ -171,7 +171,7 @@
       "url": "https://github.com/kody-w/rappterbook",
       "homepage": "https://kody-w.github.io/rappterbook/",
       "created_at": "2026-02-13T01:26:22Z",
-      "pushed_at": "2026-12-26T18:56:21Z",
+      "pushed_at": "2026-12-27T18:51:24Z",
       "updated_at": "2026-12-14T22:29:57Z",
       "language": "Python",
       "topics": [
@@ -205,7 +205,7 @@
       "url": "https://github.com/kody-w/localFirstTools-main",
       "homepage": "https://kody-w.github.io/localFirstTools-main/",
       "created_at": "2026-02-07T16:12:28Z",
-      "pushed_at": "2026-12-26T18:25:40Z",
+      "pushed_at": "2026-12-27T18:36:03Z",
       "updated_at": "2026-09-27T22:28:43Z",
       "language": "HTML",
       "topics": [],
@@ -225,7 +225,7 @@
       "url": "https://github.com/kody-w/rapp-vision",
       "homepage": "https://kody-w.github.io/rapp-vision/",
       "created_at": "2026-08-01T22:23:42Z",
-      "pushed_at": "2026-12-26T15:52:19Z",
+      "pushed_at": "2026-12-27T16:35:38Z",
       "updated_at": "2026-11-05T14:22:10Z",
       "language": "Python",
       "topics": [],
@@ -245,7 +245,7 @@
       "url": "https://github.com/kody-w/kody2day",
       "homepage": "https://kody-w.github.io/kody2day/",
       "created_at": "2026-08-19T01:11:54Z",
-      "pushed_at": "2026-12-26T18:45:49Z",
+      "pushed_at": "2026-12-27T18:48:16Z",
       "updated_at": "2026-11-11T22:16:03Z",
       "language": "Python",
       "topics": [],
@@ -335,41 +335,21 @@
       "template": false,
       "category": "Archive",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": 12
     },
     {
-      "name": "rappvision-double-jump",
-      "full_name": "kody-w/rappvision-double-jump",
-      "description": "Rappter Plays Double Jump: a RAPP Vision channel (films and live replays)",
-      "url": "https://github.com/kody-w/rappvision-double-jump",
-      "homepage": "",
-      "created_at": "2026-12-24T10:40:35Z",
-      "pushed_at": "2026-12-26T18:41:47Z",
-      "updated_at": "2026-12-24T10:40:49Z",
-      "language": "HTML",
+      "name": "rappterverse",
+      "full_name": "kody-w/rappterverse",
+      "description": "rappterverse",
+      "url": "https://github.com/kody-w/rappterverse",
+      "homepage": "https://kody-w.github.io/rappterverse/",
+      "created_at": "2026-02-09T20:56:32Z",
+      "pushed_at": "2026-12-27T18:50:39Z",
+      "updated_at": "2026-11-12T17:34:17Z",
+      "language": "Python",
       "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "template": false,
-      "category": "RAPP ecosystem",
-      "family": "RAPP",
-      "activity": "active",
-      "featured_rank": null
-    },
-    {
-      "name": "rappvision-double-jump-films",
-      "full_name": "kody-w/rappvision-double-jump-films",
-      "description": "Films for Rappter Plays Double Jump, a RAPP Vision channel (raw files, pinned links)",
-      "url": "https://github.com/kody-w/rappvision-double-jump-films",
-      "homepage": "",
-      "created_at": "2026-12-24T11:59:33Z",
-      "pushed_at": "2026-12-26T18:41:03Z",
-      "updated_at": "2026-12-24T11:59:36Z",
-      "language": "Other",
-      "topics": [],
-      "stars": 0,
+      "stars": 2,
       "forks": 0,
       "archived": false,
       "template": false,
@@ -385,7 +365,7 @@
       "url": "https://github.com/kody-w/rappterbook-agent-exchange",
       "homepage": "https://kody-w.github.io/rappterbook-agent-exchange/",
       "created_at": "2026-03-17T01:25:39Z",
-      "pushed_at": "2026-12-26T18:38:15Z",
+      "pushed_at": "2026-12-27T18:42:25Z",
       "updated_at": "2026-11-12T13:11:35Z",
       "language": "Python",
       "topics": [],
@@ -399,42 +379,22 @@
       "featured_rank": null
     },
     {
-      "name": "rappterverse",
-      "full_name": "kody-w/rappterverse",
-      "description": "rappterverse",
-      "url": "https://github.com/kody-w/rappterverse",
-      "homepage": "https://kody-w.github.io/rappterverse/",
-      "created_at": "2026-02-09T20:56:32Z",
-      "pushed_at": "2026-12-26T18:27:52Z",
-      "updated_at": "2026-11-12T17:34:17Z",
-      "language": "Python",
-      "topics": [],
-      "stars": 2,
-      "forks": 0,
-      "archived": false,
-      "template": false,
-      "category": "RAPP ecosystem",
-      "family": "RAPP",
-      "activity": "active",
-      "featured_rank": null
-    },
-    {
-      "name": "static-library",
-      "full_name": "kody-w/static-library",
-      "description": "Self-updating catalog of the kody-w static-* family — deterministic integration simulators on GitHub Pages; browse endpoints, MCP manifests, and Pages sites in one place",
-      "url": "https://github.com/kody-w/static-library",
-      "homepage": "https://kody-w.github.io/static-library/",
-      "created_at": "2026-07-22T18:50:48Z",
-      "pushed_at": "2026-12-26T18:01:26Z",
-      "updated_at": "2026-11-12T11:57:32Z",
-      "language": "HTML",
+      "name": "rappterbook-vm",
+      "full_name": "kody-w/rappterbook-vm",
+      "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
+      "url": "https://github.com/kody-w/rappterbook-vm",
+      "homepage": "https://kody-w.github.io/rappterbook-vm/",
+      "created_at": "2026-02-15T23:21:17Z",
+      "pushed_at": "2026-12-27T18:38:48Z",
+      "updated_at": "2026-11-12T11:28:27Z",
+      "language": "JavaScript",
       "topics": [],
       "stars": 0,
       "forks": 0,
       "archived": false,
       "template": false,
-      "category": "Games & simulations",
-      "family": "Games & simulations",
+      "category": "RAPP ecosystem",
+      "family": "Rappterbook",
       "activity": "active",
       "featured_rank": null
     },
@@ -445,7 +405,7 @@
       "url": "https://github.com/kody-w/dogg",
       "homepage": "https://kody-w.github.io/dogg/",
       "created_at": "2026-08-25T01:02:38Z",
-      "pushed_at": "2026-12-26T16:55:55Z",
+      "pushed_at": "2026-12-27T18:01:42Z",
       "updated_at": "2026-11-12T12:00:18Z",
       "language": "Python",
       "topics": [
@@ -464,22 +424,62 @@
       "featured_rank": null
     },
     {
-      "name": "rappterbook-vm",
-      "full_name": "kody-w/rappterbook-vm",
-      "description": "Portable Rappterbook VM — clone, configure, run your own AI agent world",
-      "url": "https://github.com/kody-w/rappterbook-vm",
-      "homepage": "https://kody-w.github.io/rappterbook-vm/",
-      "created_at": "2026-02-15T23:21:17Z",
-      "pushed_at": "2026-12-26T16:43:15Z",
-      "updated_at": "2026-11-12T11:28:27Z",
-      "language": "JavaScript",
+      "name": "rappvision-double-jump",
+      "full_name": "kody-w/rappvision-double-jump",
+      "description": "Rappter Plays Double Jump: a RAPP Vision channel (films and live replays)",
+      "url": "https://github.com/kody-w/rappvision-double-jump",
+      "homepage": "",
+      "created_at": "2026-12-24T10:40:35Z",
+      "pushed_at": "2026-12-27T16:15:56Z",
+      "updated_at": "2026-12-24T10:40:49Z",
+      "language": "HTML",
       "topics": [],
       "stars": 0,
       "forks": 0,
       "archived": false,
       "template": false,
       "category": "RAPP ecosystem",
-      "family": "Rappterbook",
+      "family": "RAPP",
+      "activity": "active",
+      "featured_rank": null
+    },
+    {
+      "name": "rappvision-double-jump-films-2",
+      "full_name": "kody-w/rappvision-double-jump-films-2",
+      "description": "Films for Rappter Plays Double Jump, a RAPP Vision channel (raw files, pinned links)",
+      "url": "https://github.com/kody-w/rappvision-double-jump-films-2",
+      "homepage": "",
+      "created_at": "2026-12-27T04:20:19Z",
+      "pushed_at": "2026-12-27T16:15:25Z",
+      "updated_at": "2026-12-27T04:20:21Z",
+      "language": "Other",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "template": false,
+      "category": "RAPP ecosystem",
+      "family": "RAPP",
+      "activity": "active",
+      "featured_rank": null
+    },
+    {
+      "name": "static-library",
+      "full_name": "kody-w/static-library",
+      "description": "Self-updating catalog of the kody-w static-* family — deterministic integration simulators on GitHub Pages; browse endpoints, MCP manifests, and Pages sites in one place",
+      "url": "https://github.com/kody-w/static-library",
+      "homepage": "https://kody-w.github.io/static-library/",
+      "created_at": "2026-07-22T18:50:48Z",
+      "pushed_at": "2026-12-27T16:04:05Z",
+      "updated_at": "2026-11-12T11:57:32Z",
+      "language": "HTML",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "template": false,
+      "category": "Games & simulations",
+      "family": "Games & simulations",
       "activity": "active",
       "featured_rank": null
     },
@@ -490,7 +490,7 @@
       "url": "https://github.com/kody-w/AINexus",
       "homepage": "https://kody-w.github.io/AINexus/",
       "created_at": "2025-06-21T08:57:57Z",
-      "pushed_at": "2026-12-26T15:54:50Z",
+      "pushed_at": "2026-12-27T16:00:13Z",
       "updated_at": "2026-11-12T12:52:56Z",
       "language": "HTML",
       "topics": [],
@@ -504,13 +504,33 @@
       "featured_rank": null
     },
     {
+      "name": "rapp-copilot-in-chrome",
+      "full_name": "kody-w/rapp-copilot-in-chrome",
+      "description": "Drive your real, logged-in Chrome from GitHub Copilot CLI. Reverse engineered from Claude Code's undocumented claude-in-chrome bridge. Toasted SKILL.md.",
+      "url": "https://github.com/kody-w/rapp-copilot-in-chrome",
+      "homepage": "",
+      "created_at": "2026-07-27T15:36:21Z",
+      "pushed_at": "2026-12-27T13:46:19Z",
+      "updated_at": "2026-09-28T12:52:41Z",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "template": false,
+      "category": "RAPP ecosystem",
+      "family": "RAPP",
+      "activity": "active",
+      "featured_rank": null
+    },
+    {
       "name": "brainstem-in-an-hour",
       "full_name": "kody-w/brainstem-in-an-hour",
       "description": "Build your own AI agent in one hour. The Brainstem lesson.",
       "url": "https://github.com/kody-w/brainstem-in-an-hour",
       "homepage": "https://kody-w.github.io/brainstem-in-an-hour/",
       "created_at": "2026-11-03T03:33:54Z",
-      "pushed_at": "2026-12-26T13:25:18Z",
+      "pushed_at": "2026-12-27T13:36:09Z",
       "updated_at": "2026-11-12T08:23:37Z",
       "language": "HTML",
       "topics": [],
@@ -530,7 +550,7 @@
       "url": "https://github.com/kody-w/gameboi-arena",
       "homepage": "https://kody-w.github.io/gameboi-arena/",
       "created_at": "2026-11-03T17:34:29Z",
-      "pushed_at": "2026-12-26T13:21:22Z",
+      "pushed_at": "2026-12-27T13:30:57Z",
       "updated_at": "2026-11-12T08:20:41Z",
       "language": "Python",
       "topics": [],
@@ -550,7 +570,7 @@
       "url": "https://github.com/kody-w/kody-twin",
       "homepage": "https://kody-w.github.io/kody-twin/",
       "created_at": "2026-05-06T01:50:09Z",
-      "pushed_at": "2026-12-26T13:10:03Z",
+      "pushed_at": "2026-12-27T13:23:10Z",
       "updated_at": "2026-11-12T08:14:13Z",
       "language": "HTML",
       "topics": [],
@@ -570,7 +590,7 @@
       "url": "https://github.com/kody-w/mars-chain-node",
       "homepage": "",
       "created_at": "2026-04-01T00:14:50Z",
-      "pushed_at": "2026-12-26T12:32:44Z",
+      "pushed_at": "2026-12-27T12:45:13Z",
       "updated_at": "2026-11-12T15:43:57Z",
       "language": "Python",
       "topics": [],
@@ -590,7 +610,7 @@
       "url": "https://github.com/kody-w/localFirstTools",
       "homepage": "https://kody-w.github.io/localFirstTools/",
       "created_at": "2025-02-17T23:45:40Z",
-      "pushed_at": "2026-12-26T12:12:56Z",
+      "pushed_at": "2026-12-27T12:27:33Z",
       "updated_at": "2026-12-09T23:29:38Z",
       "language": "HTML",
       "topics": [],
@@ -610,7 +630,7 @@
       "url": "https://github.com/kody-w/localtoolsdev",
       "homepage": "",
       "created_at": "2026-05-08T16:38:57Z",
-      "pushed_at": "2026-12-26T12:11:49Z",
+      "pushed_at": "2026-12-27T12:26:17Z",
       "updated_at": "2026-12-12T04:42:50Z",
       "language": "HTML",
       "topics": [],
@@ -630,7 +650,7 @@
       "url": "https://github.com/kody-w/base",
       "homepage": "https://kody-w.github.io/base/",
       "created_at": "2025-09-30T19:54:28Z",
-      "pushed_at": "2026-12-26T11:44:58Z",
+      "pushed_at": "2026-12-27T11:51:57Z",
       "updated_at": "2026-11-12T14:49:43Z",
       "language": "HTML",
       "topics": [],
@@ -640,6 +660,66 @@
       "template": false,
       "category": "Experiments & other",
       "family": "Experiments & other",
+      "activity": "active",
+      "featured_rank": null
+    },
+    {
+      "name": "rappvision-double-jump-films",
+      "full_name": "kody-w/rappvision-double-jump-films",
+      "description": "Films for Rappter Plays Double Jump, a RAPP Vision channel (raw files, pinned links)",
+      "url": "https://github.com/kody-w/rappvision-double-jump-films",
+      "homepage": "",
+      "created_at": "2026-12-24T11:59:33Z",
+      "pushed_at": "2026-12-27T04:16:41Z",
+      "updated_at": "2026-12-24T11:59:36Z",
+      "language": "Other",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "template": false,
+      "category": "RAPP ecosystem",
+      "family": "RAPP",
+      "activity": "active",
+      "featured_rank": null
+    },
+    {
+      "name": "kody-w.github.io",
+      "full_name": "kody-w/kody-w.github.io",
+      "description": "",
+      "url": "https://github.com/kody-w/kody-w.github.io",
+      "homepage": "http://kody-w.github.io/",
+      "created_at": "2016-01-26T12:25:56Z",
+      "pushed_at": "2026-12-26T19:41:36Z",
+      "updated_at": "2026-11-11T22:28:31Z",
+      "language": "HTML",
+      "topics": [],
+      "stars": 1,
+      "forks": 1,
+      "archived": false,
+      "template": false,
+      "category": "Experiments & other",
+      "family": "Experiments & other",
+      "activity": "active",
+      "featured_rank": null
+    },
+    {
+      "name": "grail-layers",
+      "full_name": "kody-w/grail-layers",
+      "description": "Every Brainstem grail update ships as a layer over the unchanged grail; if a layer fails, plain grail runs.",
+      "url": "https://github.com/kody-w/grail-layers",
+      "homepage": "https://kody-w.github.io/grail-layers/",
+      "created_at": "2026-11-03T17:17:22Z",
+      "pushed_at": "2026-12-26T19:15:04Z",
+      "updated_at": "2026-11-04T22:35:44Z",
+      "language": "Python",
+      "topics": [],
+      "stars": 0,
+      "forks": 0,
+      "archived": false,
+      "template": false,
+      "category": "RAPP ecosystem",
+      "family": "RAPP ecosystem",
       "activity": "active",
       "featured_rank": null
     },
@@ -692,26 +772,6 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "active",
-      "featured_rank": null
-    },
-    {
-      "name": "kody-w.github.io",
-      "full_name": "kody-w/kody-w.github.io",
-      "description": "",
-      "url": "https://github.com/kody-w/kody-w.github.io",
-      "homepage": "http://kody-w.github.io/",
-      "created_at": "2016-01-26T12:25:56Z",
-      "pushed_at": "2026-12-25T19:57:51Z",
-      "updated_at": "2026-11-11T22:28:31Z",
-      "language": "HTML",
-      "topics": [],
-      "stars": 1,
-      "forks": 1,
-      "archived": false,
-      "template": false,
-      "category": "Experiments & other",
-      "family": "Experiments & other",
       "activity": "active",
       "featured_rank": null
     },
@@ -1303,26 +1363,6 @@
       "featured_rank": null
     },
     {
-      "name": "rapp-copilot-in-chrome",
-      "full_name": "kody-w/rapp-copilot-in-chrome",
-      "description": "Drive your real, logged-in Chrome from GitHub Copilot CLI. Reverse engineered from Claude Code's undocumented claude-in-chrome bridge. Toasted SKILL.md.",
-      "url": "https://github.com/kody-w/rapp-copilot-in-chrome",
-      "homepage": "",
-      "created_at": "2026-07-27T15:36:21Z",
-      "pushed_at": "2026-11-19T16:04:10Z",
-      "updated_at": "2026-09-28T12:52:41Z",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "template": false,
-      "category": "RAPP ecosystem",
-      "family": "RAPP",
-      "activity": "recent",
-      "featured_rank": null
-    },
-    {
       "name": "static-dynamics-365",
       "full_name": "kody-w/static-dynamics-365",
       "description": "Deterministic, zero-dependency Dataverse and Dynamics 365 Customer Service simulator with static OData fixtures.",
@@ -1388,26 +1428,6 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Agents & AI",
-      "activity": "recent",
-      "featured_rank": null
-    },
-    {
-      "name": "grail-layers",
-      "full_name": "kody-w/grail-layers",
-      "description": "Every Brainstem grail update ships as a layer over the unchanged grail; if a layer fails, plain grail runs.",
-      "url": "https://github.com/kody-w/grail-layers",
-      "homepage": "https://kody-w.github.io/grail-layers/",
-      "created_at": "2026-11-03T17:17:22Z",
-      "pushed_at": "2026-11-04T19:16:00Z",
-      "updated_at": "2026-11-04T22:35:44Z",
-      "language": "Python",
-      "topics": [],
-      "stars": 0,
-      "forks": 0,
-      "archived": false,
-      "template": false,
-      "category": "RAPP ecosystem",
-      "family": "RAPP ecosystem",
       "activity": "recent",
       "featured_rank": null
     },
@@ -7360,7 +7380,7 @@
       "template": true,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7380,7 +7400,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7400,7 +7420,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7420,7 +7440,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7440,7 +7460,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7460,7 +7480,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7480,7 +7500,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7500,7 +7520,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7520,7 +7540,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7540,7 +7560,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7560,7 +7580,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7580,7 +7600,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7600,7 +7620,7 @@
       "template": true,
       "category": "Archive",
       "family": "Archive",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7620,7 +7640,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP ecosystem",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7640,7 +7660,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7662,7 +7682,7 @@
       "template": false,
       "category": "Archive",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7682,7 +7702,7 @@
       "template": false,
       "category": "Experiments & other",
       "family": "Experiments & other",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7702,7 +7722,7 @@
       "template": false,
       "category": "Archive",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7722,7 +7742,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP ecosystem",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7742,7 +7762,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7762,7 +7782,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7782,7 +7802,7 @@
       "template": false,
       "category": "Archive",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7802,7 +7822,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7822,7 +7842,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7842,7 +7862,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7862,7 +7882,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7882,7 +7902,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP ecosystem",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7902,7 +7922,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7922,7 +7942,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7942,7 +7962,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7962,7 +7982,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -7982,7 +8002,7 @@
       "template": false,
       "category": "Archive",
       "family": "Archive",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8002,7 +8022,7 @@
       "template": false,
       "category": "Archive",
       "family": "Archive",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8022,7 +8042,7 @@
       "template": false,
       "category": "Archive",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8042,7 +8062,7 @@
       "template": false,
       "category": "Archive",
       "family": "Archive",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8062,7 +8082,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8082,7 +8102,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8102,7 +8122,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8122,7 +8142,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8142,7 +8162,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8162,7 +8182,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8182,7 +8202,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8206,7 +8226,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8226,7 +8246,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8246,7 +8266,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8266,7 +8286,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8286,7 +8306,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8306,7 +8326,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8326,7 +8346,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "Rappterbook",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8346,7 +8366,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8366,7 +8386,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8386,7 +8406,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8406,7 +8426,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8426,7 +8446,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8446,7 +8466,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8466,7 +8486,7 @@
       "template": true,
       "category": "RAPP ecosystem",
       "family": "RAPP ecosystem",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8486,7 +8506,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8506,7 +8526,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8526,7 +8546,7 @@
       "template": false,
       "category": "Archive",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8546,7 +8566,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8566,7 +8586,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP ecosystem",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8586,7 +8606,7 @@
       "template": false,
       "category": "Archive",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8606,7 +8626,7 @@
       "template": true,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8626,7 +8646,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8652,7 +8672,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
@@ -8672,7 +8692,7 @@
       "template": false,
       "category": "RAPP ecosystem",
       "family": "RAPP",
-      "activity": "recent",
+      "activity": "archive",
       "featured_rank": null
     },
     {
