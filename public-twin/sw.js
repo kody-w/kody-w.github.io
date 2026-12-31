@@ -4,11 +4,11 @@ importScripts('/js/twin-engine.js');
 
 var CORPUS_PATH = '/api/twin-corpus.json';
 var BASELINE_SOURCE_MANIFEST_SHA256 =
-  '2c1e8e13a211a1c634b0420e9e277e7c37928e07c1aeaff92656df33ee2e08ca';
+  'aef091306603f4f901108d1fdd34fb6511f7b1cfa6092ad172d5ba135a6a1688';
 var BASELINE_CORPUS_SHA256 =
-  'a1964ec8aa025395c9e61984e26a79bc2d29368488c4844d5d83885696218938';
+  'fa400c3d7c4f7f1e1175f81575ee186b10974a2069ff6a390426d062af7dc3cc';
 var SHELL_RELEASE_SHA256 =
-  'ce78c9dfa7bc37532f3e8edf241030ca709e19555b638d8fdd2b2fc835ee506b';
+  '1a27f57be8e1a85afde43855f0fc38d7fa87d34d49f426891890119a0db36a02';
 var SHELL_CACHE = 'kody-twin-shell-' + SHELL_RELEASE_SHA256.slice(0, 16);
 var CORPUS_CACHE = 'kody-twin-corpus-' + BASELINE_CORPUS_SHA256.slice(0, 16);
 var SHELL_MANIFEST_PATH = '/public-twin/shell-manifest.json';
