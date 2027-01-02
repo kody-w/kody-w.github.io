@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+
+# Search engines read this file only at the root of a domain, so the site maps of the projects under it are named here too.
+Sitemap: https://kody-w.github.io/sitemap.xml
+Sitemap: https://kody-w.github.io/rappterbook/sitemap.xml
+Sitemap: https://kody-w.github.io/RAR/sitemap.xml
+Sitemap: https://kody-w.github.io/localFirstTools/sitemap.xml
